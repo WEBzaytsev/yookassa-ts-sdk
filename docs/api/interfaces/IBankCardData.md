@@ -6,7 +6,7 @@
 
 # Interface: IBankCardData
 
-Defined in: [src/types/payments/paymentMethod.type.ts:188](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L188)
+Defined in: [src/types/payments/paymentMethod.type.ts:192](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L192)
 
 Данные банковской карты в ответе API
 
@@ -20,7 +20,7 @@ https://yookassa.ru/developers/api#payment_object_payment_method_card
 
 > `optional` **card\_product?**: `object`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:200](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L200)
+Defined in: [src/types/payments/paymentMethod.type.ts:204](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L204)
 
 Продукт банковской карты
 
@@ -42,7 +42,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:200](https://github.com/WE
 
 > **card\_type**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:198](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L198)
+Defined in: [src/types/payments/paymentMethod.type.ts:202](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L202)
 
 Тип банковской карты
 
@@ -52,7 +52,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:198](https://github.com/WE
 
 > **expiry\_month**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:196](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L196)
+Defined in: [src/types/payments/paymentMethod.type.ts:200](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L200)
 
 Срок действия — месяц (MM)
 
@@ -62,7 +62,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:196](https://github.com/WE
 
 > **expiry\_year**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:194](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L194)
+Defined in: [src/types/payments/paymentMethod.type.ts:198](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L198)
 
 Срок действия — год (YYYY)
 
@@ -72,7 +72,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:194](https://github.com/WE
 
 > `optional` **first6?**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:190](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L190)
+Defined in: [src/types/payments/paymentMethod.type.ts:194](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L194)
 
 Первые 6 цифр номера карты (BIN)
 
@@ -82,7 +82,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:190](https://github.com/WE
 
 > `optional` **issuer\_country?**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:207](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L207)
+Defined in: [src/types/payments/paymentMethod.type.ts:211](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L211)
 
 Код страны банка-эмитента (ISO 3166-1 alpha-2)
 
@@ -92,7 +92,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:207](https://github.com/WE
 
 > `optional` **issuer\_name?**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:209](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L209)
+Defined in: [src/types/payments/paymentMethod.type.ts:213](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L213)
 
 Название банка-эмитента
 
@@ -102,7 +102,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:209](https://github.com/WE
 
 > **last4**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:192](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L192)
+Defined in: [src/types/payments/paymentMethod.type.ts:196](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L196)
 
 Последние 4 цифры номера карты
 
@@ -112,6 +112,6 @@ Defined in: [src/types/payments/paymentMethod.type.ts:192](https://github.com/WE
 
 > `optional` **source?**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:211](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L211)
+Defined in: [src/types/payments/paymentMethod.type.ts:215](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L215)
 
 Источник данных карты — если использовали Pay-сервис

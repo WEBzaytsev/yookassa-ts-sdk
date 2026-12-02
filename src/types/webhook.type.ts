@@ -20,6 +20,14 @@ export enum WebhookEventEnum {
 
 export type WebhookEvent = `${WebhookEventEnum}`
 
+/** События, на которые можно подписаться через `POST /webhooks` */
+export type CreatableWebhookEvent =
+    | 'payment.waiting_for_capture'
+    | 'payment.succeeded'
+    | 'payment.canceled'
+    | 'refund.succeeded'
+    | 'payment_method.active'
+
 /** Вебхук для уведомлений о событиях */
 export interface IWebhook {
     /** ID вебхука */
@@ -35,7 +43,7 @@ export interface CreateWebhookRequest {
     /** Событие для уведомления
      * @see https://yookassa.ru/developers/api#create_webhook
      */
-    event: WebhookEvent
+    event: CreatableWebhookEvent
     /** URL, на который ЮKassa шлёт уведомления */
     url: string
 }

@@ -6,7 +6,7 @@
 
 # Interface: PaymentMethodDataAlfaPay
 
-Defined in: [src/types/payments/paymentMethod.type.ts:512](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L512)
+Defined in: [src/types/payments/paymentMethod.type.ts:563](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L563)
 
 Данные для оплаты через Alfa Pay
 
@@ -16,4 +16,4 @@ Defined in: [src/types/payments/paymentMethod.type.ts:512](https://github.com/WE
 
 > **type**: `"alfa_pay"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:513](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L513)
+Defined in: [src/types/payments/paymentMethod.type.ts:564](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L564)

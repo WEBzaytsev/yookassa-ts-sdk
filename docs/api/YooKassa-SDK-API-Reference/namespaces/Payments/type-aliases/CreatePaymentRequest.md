@@ -6,9 +6,9 @@
 
 # Type Alias: CreatePaymentRequest
 
-> **CreatePaymentRequest** = `Pick`\<[`IPayment`](../interfaces/IPayment.md), `"amount"` \| `"description"` \| `"recipient"` \| `"confirmation"` \| `"metadata"` \| `"transfers"` \| `"deal"` \| `"merchant_customer_id"`\> & `object`
+> **CreatePaymentRequest** = `Pick`\<[`IPayment`](../interfaces/IPayment.md), `"amount"` \| `"description"` \| `"confirmation"` \| `"metadata"` \| `"deal"` \| `"merchant_customer_id"`\> & `object`
 
-Defined in: [src/types/payments/payment.type.ts:229](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/payment.type.ts#L229)
+Defined in: [src/types/payments/payment.type.ts:235](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/payment.type.ts#L235)
 
 Запрос создания платежа. Платёж последовательно переходит из статуса в статус.
 
@@ -45,9 +45,9 @@ IPv4 или IPv6 пользователя. По умолчанию — IP TCP-с
 
 ID [сохранённого способа оплаты](https://yookassa.ru/developers/payment-acceptance/scenario-extensions/recurring-payments)
 
-### payment\_order\_data?
+### payment\_order?
 
-> `optional` **payment\_order\_data?**: [`PaymentOrderData`](../../../../type-aliases/PaymentOrderData.md)
+> `optional` **payment\_order?**: [`PaymentOrderData`](../../../../type-aliases/PaymentOrderData.md)
 
 Платёжное поручение ЖКХ.
 
@@ -62,6 +62,12 @@ https://yookassa.ru/developers/payment-acceptance/scenario-extensions/utility-pa
 Токен оплаты из [Checkout.js](https://yookassa.ru/developers/payment-acceptance/integration-scenarios/checkout-js/basics)
 или [мобильного SDK](https://yookassa.ru/developers/payment-acceptance/integration-scenarios/mobile-sdks/basics).
 Пример: `+u7PDjMTkf08NtD66P6+eYWa2yjU3gsSIhOOO+OWsOg=`
+
+### pos\_link?
+
+> `optional` **pos\_link?**: [`PosLinkPaymentData`](../../../../interfaces/PosLinkPaymentData.md)
+
+Данные кассовой ссылки для офлайн-платежа
 
 ### receipt?
 
@@ -80,6 +86,12 @@ https://yookassa.ru/developers/payment-acceptance/scenario-extensions/utility-pa
 
 Реквизиты получателя при [пополнении кошелька, счёта или баланса телефона](https://yookassa.ru/developers/payment-acceptance/scenario-extensions/receiver-data)
 
+### recipient?
+
+> `optional` **recipient?**: `Pick`\<[`IRecipient`](../interfaces/IRecipient.md), `"gateway_id"`\>
+
+Получатель платежа при разделении потоков
+
 ### save\_payment\_method?
 
 > `optional` **save\_payment\_method?**: `boolean`
@@ -96,3 +108,9 @@ https://yookassa.ru/developers/payment-acceptance/scenario-extensions/utility-pa
 #### See
 
 https://yookassa.ru/developers/payment-acceptance/getting-started/selecting-integration-scenario
+
+### transfers?
+
+> `optional` **transfers?**: [`TransferDataPayment`](TransferDataPayment.md)[]
+
+Распределение денег между магазинами

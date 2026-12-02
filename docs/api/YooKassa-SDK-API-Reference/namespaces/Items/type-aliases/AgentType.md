@@ -8,7 +8,7 @@
 
 > **AgentType** = keyof *typeof* [`AgentTypeMap`](../../../../variables/AgentTypeMap.md)
 
-Defined in: [src/types/receipt/item.type.ts:73](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L73)
+Defined in: [src/types/receipt/item.type.ts:73](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L73)
 
 Тип посредника. Передавайте в `items.agent_type` по сценарию «Сначала платёж, потом чек».
 Обязателен с ФФД 1.1 — проверьте версию кассы.

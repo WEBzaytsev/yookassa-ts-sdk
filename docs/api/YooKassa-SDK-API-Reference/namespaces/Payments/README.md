@@ -26,6 +26,7 @@
 - [DealType](type-aliases/DealType.md)
 - [PaymentStatus](type-aliases/PaymentStatus.md)
 - [StatementType](type-aliases/StatementType.md)
+- [TransferDataPayment](type-aliases/TransferDataPayment.md)
 - [TransferPayment](type-aliases/TransferPayment.md)
 
 ## Functions

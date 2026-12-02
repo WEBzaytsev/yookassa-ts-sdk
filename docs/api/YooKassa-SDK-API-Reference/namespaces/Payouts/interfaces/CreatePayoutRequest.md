@@ -6,7 +6,7 @@
 
 # Interface: CreatePayoutRequest
 
-Defined in: [src/types/payouts/payout.type.ts:148](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payout.type.ts#L148)
+Defined in: [src/types/payouts/payout.type.ts:157](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payout.type.ts#L157)
 
 Запрос создания выплаты.
 
@@ -20,7 +20,7 @@ https://yookassa.ru/developers/api#create_payout
 
 > **amount**: [`IAmount`](../../../../interfaces/IAmount.md)
 
-Defined in: [src/types/payouts/payout.type.ts:150](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payout.type.ts#L150)
+Defined in: [src/types/payouts/payout.type.ts:159](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payout.type.ts#L159)
 
 Сумма выплаты
 
@@ -30,7 +30,7 @@ Defined in: [src/types/payouts/payout.type.ts:150](https://github.com/WEBzaytsev
 
 > `optional` **deal?**: `object`
 
-Defined in: [src/types/payouts/payout.type.ts:169](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payout.type.ts#L169)
+Defined in: [src/types/payouts/payout.type.ts:178](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payout.type.ts#L178)
 
 Сделка (Безопасная сделка)
 
@@ -44,7 +44,7 @@ Defined in: [src/types/payouts/payout.type.ts:169](https://github.com/WEBzaytsev
 
 > `optional` **description?**: `string`
 
-Defined in: [src/types/payouts/payout.type.ts:167](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payout.type.ts#L167)
+Defined in: [src/types/payouts/payout.type.ts:176](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payout.type.ts#L176)
 
 Описание транзакции (до 128 символов)
 
@@ -54,7 +54,7 @@ Defined in: [src/types/payouts/payout.type.ts:167](https://github.com/WEBzaytsev
 
 > `optional` **metadata?**: [`Metadata`](../../../../interfaces/Metadata.md)
 
-Defined in: [src/types/payouts/payout.type.ts:175](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payout.type.ts#L175)
+Defined in: [src/types/payouts/payout.type.ts:184](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payout.type.ts#L184)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/types/payouts/payout.type.ts:175](https://github.com/WEBzaytsev
 
 > `optional` **payment\_method\_id?**: `string`
 
-Defined in: [src/types/payouts/payout.type.ts:165](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payout.type.ts#L165)
+Defined in: [src/types/payouts/payout.type.ts:174](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payout.type.ts#L174)
 
 ID сохранённого способа оплаты.
 Обязательно без `payout_destination_data` и `payout_token`.
@@ -73,7 +73,7 @@ ID сохранённого способа оплаты.
 
 > `optional` **payout\_destination\_data?**: [`PayoutDestinationData`](../type-aliases/PayoutDestinationData.md)
 
-Defined in: [src/types/payouts/payout.type.ts:155](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payout.type.ts#L155)
+Defined in: [src/types/payouts/payout.type.ts:164](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payout.type.ts#L164)
 
 Платёжное средство получателя.
 Обязательно без `payout_token` и `payment_method_id`.
@@ -84,7 +84,7 @@ Defined in: [src/types/payouts/payout.type.ts:155](https://github.com/WEBzaytsev
 
 > `optional` **payout\_token?**: `string`
 
-Defined in: [src/types/payouts/payout.type.ts:160](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payout.type.ts#L160)
+Defined in: [src/types/payouts/payout.type.ts:169](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payout.type.ts#L169)
 
 Токенизированные данные (например, синоним карты).
 Обязательно без `payout_destination_data` и `payment_method_id`.
@@ -95,7 +95,7 @@ Defined in: [src/types/payouts/payout.type.ts:160](https://github.com/WEBzaytsev
 
 > `optional` **personal\_data?**: `object`[]
 
-Defined in: [src/types/payouts/payout.type.ts:174](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payout.type.ts#L174)
+Defined in: [src/types/payouts/payout.type.ts:183](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payout.type.ts#L183)
 
 Персональные данные получателя.
 Только для обычных выплат. От 1 до 2 записей.

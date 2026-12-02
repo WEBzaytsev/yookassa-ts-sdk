@@ -6,7 +6,7 @@
 
 # Interface: InvoiceCancellationDetails
 
-Defined in: [src/types/invoice.type.ts:68](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/invoice.type.ts#L68)
+Defined in: [src/types/invoice.type.ts:68](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/invoice.type.ts#L68)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/types/invoice.type.ts:68](https://github.com/WEBzaytsev/yookass
 
 > **party**: [`InvoiceCancellationParty`](../type-aliases/InvoiceCancellationParty.md)
 
-Defined in: [src/types/invoice.type.ts:69](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/invoice.type.ts#L69)
+Defined in: [src/types/invoice.type.ts:69](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/invoice.type.ts#L69)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [src/types/invoice.type.ts:69](https://github.com/WEBzaytsev/yookass
 
 > **reason**: [`InvoiceCancellationReason`](../type-aliases/InvoiceCancellationReason.md)
 
-Defined in: [src/types/invoice.type.ts:70](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/invoice.type.ts#L70)
+Defined in: [src/types/invoice.type.ts:70](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/invoice.type.ts#L70)

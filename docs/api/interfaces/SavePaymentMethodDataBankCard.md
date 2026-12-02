@@ -6,7 +6,7 @@
 
 # Interface: SavePaymentMethodDataBankCard
 
-Defined in: [src/types/savedPaymentMethod.type.ts:65](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L65)
+Defined in: [src/types/savedPaymentMethod.type.ts:65](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L65)
 
 Запрос привязки банковской карты
 
@@ -16,7 +16,7 @@ Defined in: [src/types/savedPaymentMethod.type.ts:65](https://github.com/WEBzayt
 
 > **card**: [`CardRequestDataWithCsc`](CardRequestDataWithCsc.md)
 
-Defined in: [src/types/savedPaymentMethod.type.ts:67](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L67)
+Defined in: [src/types/savedPaymentMethod.type.ts:67](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L67)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/types/savedPaymentMethod.type.ts:67](https://github.com/WEBzayt
 
 > `optional` **client\_ip?**: `string`
 
-Defined in: [src/types/savedPaymentMethod.type.ts:72](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L72)
+Defined in: [src/types/savedPaymentMethod.type.ts:72](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L72)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/types/savedPaymentMethod.type.ts:72](https://github.com/WEBzayt
 
 > `optional` **confirmation?**: [`PaymentMethodsConfirmationDataRedirect`](PaymentMethodsConfirmationDataRedirect.md) \| [`PaymentMethodsConfirmationDataQr`](PaymentMethodsConfirmationDataQr.md)
 
-Defined in: [src/types/savedPaymentMethod.type.ts:73](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L73)
+Defined in: [src/types/savedPaymentMethod.type.ts:73](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L73)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/types/savedPaymentMethod.type.ts:73](https://github.com/WEBzayt
 
 > **holder**: `object`
 
-Defined in: [src/types/savedPaymentMethod.type.ts:69](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L69)
+Defined in: [src/types/savedPaymentMethod.type.ts:69](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L69)
 
 Получатель по OpenAPI — только `gateway_id`
 
@@ -54,4 +54,4 @@ Defined in: [src/types/savedPaymentMethod.type.ts:69](https://github.com/WEBzayt
 
 > **type**: `"bank_card"`
 
-Defined in: [src/types/savedPaymentMethod.type.ts:66](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L66)
+Defined in: [src/types/savedPaymentMethod.type.ts:66](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L66)

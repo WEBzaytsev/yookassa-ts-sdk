@@ -6,7 +6,7 @@
 
 # Interface: DeliveryMethodSms
 
-Defined in: [src/types/invoice.type.ts:78](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/invoice.type.ts#L78)
+Defined in: [src/types/invoice.type.ts:78](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/invoice.type.ts#L78)
 
 ## Properties
 
@@ -14,4 +14,4 @@ Defined in: [src/types/invoice.type.ts:78](https://github.com/WEBzaytsev/yookass
 
 > **type**: `"sms"`
 
-Defined in: [src/types/invoice.type.ts:79](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/invoice.type.ts#L79)
+Defined in: [src/types/invoice.type.ts:79](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/invoice.type.ts#L79)

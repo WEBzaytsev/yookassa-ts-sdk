@@ -8,7 +8,7 @@
 
 > `const` **paymentSubjectMap**: `object`
 
-Defined in: [src/dictionaries.ts:88](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/dictionaries.ts#L88)
+Defined in: [src/dictionaries.ts:84](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/dictionaries.ts#L84)
 
 **Признак предмета расчёта**
 

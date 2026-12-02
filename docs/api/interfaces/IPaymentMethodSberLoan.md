@@ -6,7 +6,7 @@
 
 # Interface: IPaymentMethodSberLoan
 
-Defined in: [src/types/payments/paymentMethod.type.ts:336](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L336)
+Defined in: [src/types/payments/paymentMethod.type.ts:340](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L340)
 
 «Покупки в кредит» от Сбербанка
 
@@ -24,7 +24,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:336](https://github.com/WE
 
 > `optional` **discount\_amount?**: [`IAmount`](IAmount.md)
 
-Defined in: [src/types/payments/paymentMethod.type.ts:339](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L339)
+Defined in: [src/types/payments/paymentMethod.type.ts:343](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L343)
 
 Сумма скидки для рассрочки. Есть у платежей в статусе `waiting_for_capture` и `succeeded`, если пользователь выбрал рассрочку
 
@@ -34,7 +34,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:339](https://github.com/WE
 
 > **id**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:217](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L217)
+Defined in: [src/types/payments/paymentMethod.type.ts:221](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L221)
 
 Идентификатор способа оплаты
 
@@ -48,7 +48,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:217](https://github.com/WE
 
 > `optional` **loan\_option?**: `` `installments_${number}` `` \| `"loan"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:347](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L347)
+Defined in: [src/types/payments/paymentMethod.type.ts:351](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L351)
 
 Тариф кредита, который пользователь выбрал при оплате.
 
@@ -63,7 +63,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:347](https://github.com/WE
 
 > **saved**: `boolean`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:219](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L219)
+Defined in: [src/types/payments/paymentMethod.type.ts:223](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L223)
 
 Сохранённый способ оплаты позволяет проводить [безакцептные списания](https://yookassa.ru/developers/payment-acceptance/scenario-extensions/recurring-payments)
 
@@ -73,11 +73,21 @@ Defined in: [src/types/payments/paymentMethod.type.ts:219](https://github.com/WE
 
 ***
 
+### suspended\_until?
+
+> `optional` **suspended\_until?**: `string`
+
+Defined in: [src/types/payments/paymentMethod.type.ts:353](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L353)
+
+Окончание периода охлаждения кредита или рассрочки (UTC, ISO 8601)
+
+***
+
 ### title?
 
 > `optional` **title?**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:221](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L221)
+Defined in: [src/types/payments/paymentMethod.type.ts:225](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L225)
 
 Название способа оплаты
 
@@ -91,7 +101,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:221](https://github.com/WE
 
 > **type**: [`sber_loan`](../enumerations/PaymentMethodsEnum.md#sber_loan)
 
-Defined in: [src/types/payments/paymentMethod.type.ts:337](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L337)
+Defined in: [src/types/payments/paymentMethod.type.ts:341](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L341)
 
 #### Overrides
 

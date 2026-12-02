@@ -1,0 +1,12 @@
+{
+  "name": "@webzaytsev/yookassa-typedoc",
+  "private": true,
+  "scripts": {
+    "generate": "typedoc"
+  },
+  "devDependencies": {
+    "typedoc": "0.28.20",
+    "typedoc-plugin-markdown": "4.14.1",
+    "typescript": "6.0.3"
+  }
+}

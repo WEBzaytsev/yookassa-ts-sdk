@@ -6,7 +6,7 @@
 
 # Interface: IConfirmationMobileApp
 
-Defined in: [src/types/payments/paymentsConfirmation.type.ts:76](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentsConfirmation.type.ts#L76)
+Defined in: [src/types/payments/paymentsConfirmation.type.ts:76](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentsConfirmation.type.ts#L76)
 
 **Сценарий Mobile application**
 
@@ -23,7 +23,7 @@ Defined in: [src/types/payments/paymentsConfirmation.type.ts:76](https://github.
 
 > **confirmation\_url**: `string`
 
-Defined in: [src/types/payments/paymentsConfirmation.type.ts:79](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentsConfirmation.type.ts#L79)
+Defined in: [src/types/payments/paymentsConfirmation.type.ts:79](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentsConfirmation.type.ts#L79)
 
 Диплинк приложения для подтверждения
 
@@ -33,7 +33,7 @@ Defined in: [src/types/payments/paymentsConfirmation.type.ts:79](https://github.
 
 > `optional` **locale?**: [`LocaleEnum`](../enumerations/LocaleEnum.md)
 
-Defined in: [src/types/payments/paymentsConfirmation.type.ts:23](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentsConfirmation.type.ts#L23)
+Defined in: [src/types/payments/paymentsConfirmation.type.ts:23](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentsConfirmation.type.ts#L23)
 
 Язык интерфейса, писем и SMS (ISO/IEC 15897): `ru_RU`, `en_US`. Регистр важен
 
@@ -47,7 +47,7 @@ Defined in: [src/types/payments/paymentsConfirmation.type.ts:23](https://github.
 
 > `optional` **return\_url?**: `string`
 
-Defined in: [src/types/payments/paymentsConfirmation.type.ts:84](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentsConfirmation.type.ts#L84)
+Defined in: [src/types/payments/paymentsConfirmation.type.ts:84](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentsConfirmation.type.ts#L84)
 
 URL или диплинк возврата после подтверждения или отмены.
 До 255 символов для SberPay, 2048 — для остальных.
@@ -58,7 +58,7 @@ URL или диплинк возврата после подтверждения
 
 > **type**: `"mobile_application"`
 
-Defined in: [src/types/payments/paymentsConfirmation.type.ts:77](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentsConfirmation.type.ts#L77)
+Defined in: [src/types/payments/paymentsConfirmation.type.ts:77](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentsConfirmation.type.ts#L77)
 
 Код сценария подтверждения
 

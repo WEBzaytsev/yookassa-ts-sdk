@@ -6,7 +6,7 @@
 
 # Interface: IRecipient
 
-Defined in: [src/types/payments/payment.type.ts:44](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/payment.type.ts#L44)
+Defined in: [src/types/payments/payment.type.ts:45](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/payment.type.ts#L45)
 
 Получатель платежа
 
@@ -16,7 +16,7 @@ Defined in: [src/types/payments/payment.type.ts:44](https://github.com/WEBzaytse
 
 > **account\_id**: `string`
 
-Defined in: [src/types/payments/payment.type.ts:46](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/payment.type.ts#L46)
+Defined in: [src/types/payments/payment.type.ts:47](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/payment.type.ts#L47)
 
 ID магазина в ЮKassa
 
@@ -26,6 +26,6 @@ ID магазина в ЮKassa
 
 > **gateway\_id**: `string`
 
-Defined in: [src/types/payments/payment.type.ts:48](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/payment.type.ts#L48)
+Defined in: [src/types/payments/payment.type.ts:49](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/payment.type.ts#L49)
 
 ID субаккаунта для разделения потоков платежей

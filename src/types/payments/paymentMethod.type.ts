@@ -14,6 +14,7 @@ export type IPaymentMethod =
     | IPaymentMethodQiwi
     | IPaymentMethodSberbank
     | IPaymentMethodSberLoan
+    | IPaymentMethodElectronicCertificate
     | IPaymentMethodSberBnpl
     | IPaymentMethodApplePay
     | IPaymentMethodGooglePay
@@ -63,6 +64,9 @@ export enum PaymentMethodsEnum {
 
     /** «Покупки в кредит» от Сбербанка */
     sber_loan = 'sber_loan',
+
+    /** Электронный сертификат */
+    electronic_certificate = 'electronic_certificate',
 
     /** Плати частями (BNPL от СберБанка) */
     sber_bnpl = 'sber_bnpl',
@@ -345,6 +349,35 @@ export interface IPaymentMethodSberLoan extends IGeneralPayMethod {
      * Есть у платежей в статусе `waiting_for_capture` и `succeeded`.
      */
     loan_option?: 'loan' | `installments_${number}`
+    /** Окончание периода охлаждения кредита или рассрочки (UTC, ISO 8601) */
+    suspended_until?: string
+}
+
+export interface ElectronicCertificatePayment {
+    amount: IAmount
+    basket_id: string
+}
+
+export interface ElectronicCertificate {
+    certificate_id: string
+    tru_quantity: number
+    available_compensation: IAmount
+    applied_compensation: IAmount
+}
+
+export interface ElectronicCertificateApprovedArticle {
+    article_number: number
+    tru_code: string
+    article_code?: string
+    certificates: ElectronicCertificate[]
+}
+
+/** Оплата по электронному сертификату */
+export interface IPaymentMethodElectronicCertificate extends IGeneralPayMethod {
+    type: PaymentMethodsEnum.electronic_certificate
+    card?: IBankCardData
+    electronic_certificate?: ElectronicCertificatePayment
+    articles?: ElectronicCertificateApprovedArticle[]
 }
 
 /**
@@ -498,6 +531,24 @@ export interface PaymentMethodDataSberLoan {
     type: 'sber_loan'
 }
 
+export interface ElectronicCertificateArticle {
+    article_number: number
+    tru_code: string
+    article_code?: string
+    article_name: string
+    quantity: number
+    price: IAmount
+    metadata?: Record<string, string>
+}
+
+/** Данные для оплаты по электронному сертификату */
+export interface PaymentMethodDataElectronicCertificate {
+    type: 'electronic_certificate'
+    card?: PaymentMethodDataCard['card']
+    electronic_certificate?: ElectronicCertificatePayment
+    articles?: ElectronicCertificateArticle[]
+}
+
 /**
  * Данные для оплаты через «Плати частями» (BNPL от СберБанка)
  * @see https://yookassa.ru/developers/payment-acceptance/integration-scenarios/manual-integration/other/sber-bnpl
@@ -530,5 +581,6 @@ export type PaymentMethodData =
     | PaymentMethodDataCash
     | PaymentMethodDataInstallments
     | PaymentMethodDataSberLoan
+    | PaymentMethodDataElectronicCertificate
     | PaymentMethodDataSberBnpl
     | PaymentMethodDataAlfaPay

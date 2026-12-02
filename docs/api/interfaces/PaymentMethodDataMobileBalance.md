@@ -6,7 +6,7 @@
 
 # Interface: PaymentMethodDataMobileBalance
 
-Defined in: [src/types/payments/paymentMethod.type.ts:478](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L478)
+Defined in: [src/types/payments/paymentMethod.type.ts:511](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L511)
 
 Данные для оплаты с баланса телефона
 
@@ -16,7 +16,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:478](https://github.com/WE
 
 > `optional` **phone?**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:481](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L481)
+Defined in: [src/types/payments/paymentMethod.type.ts:514](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L514)
 
 Телефон, с баланса которого списывают платёж
 
@@ -26,4 +26,4 @@ Defined in: [src/types/payments/paymentMethod.type.ts:481](https://github.com/WE
 
 > **type**: `"mobile_balance"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:479](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L479)
+Defined in: [src/types/payments/paymentMethod.type.ts:512](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L512)

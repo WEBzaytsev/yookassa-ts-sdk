@@ -33,7 +33,7 @@ export namespace Items {
      *
      * Заполните хотя бы одно поле.
      */
-    interface MarkCodeInfo {
+    export interface MarkCodeInfo {
         /** Код товара, как прочитал сканер (тег 54 ФЗ — 2000).
          * Для кассы Orange Data.
          *
@@ -78,7 +78,7 @@ export namespace Items {
      */
     export type Supplier = {
         /** Наименование поставщика (тег 54 ФЗ — 1225). Обязателен с ФФД 1.1 */
-        name: string
+        name?: string
         /** Телефон поставщика (тег 54 ФЗ — 1171).
          * Формат ITU-T E.164. Обязателен с ФФД 1.1.
          * @example `79000000000`.
@@ -232,6 +232,8 @@ export namespace Items {
          * Пример: `00 00 00 01 00 21 FA 41 00 23 05 41 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 12 00 AB 00`.
          */
         product_code?: string
+        /** Планируемый статус товара (тег 54 ФЗ — 2003) */
+        planned_status?: number
         /** Код товара (тег 54 ФЗ — 1163).
          *
          * Обязателен, если одновременно:
@@ -254,5 +256,11 @@ export namespace Items {
          * Отраслевой реквизит предмета расчёта (тег 54 ФЗ — 1260). Для Чеков ЮKassa или касс на ФФД 1.2
          */
         payment_subject_industry_details?: PaymentSubjectIndustryDetails[]
+    }
+
+    /** Позиция отдельного чека, создаваемого через `POST /receipts` */
+    export interface PostReceiptItem extends Item {
+        /** Дополнительный реквизит предмета расчёта (тег 54 ФЗ — 1191) */
+        additional_payment_subject_props?: string
     }
 }

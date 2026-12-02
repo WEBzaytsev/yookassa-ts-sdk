@@ -129,6 +129,15 @@ export namespace Payouts {
         succeeded_at?: string
         /** Сделка Безопасной сделки */
         deal?: { id: string }
+        /** @deprecated Выплаты самозанятым больше недоступны */
+        self_employed?: { id: string }
+        /** @deprecated Чек самозанятого сохранён для обратной совместимости */
+        receipt?: {
+            service_name: string
+            npd_receipt_id?: string
+            url?: string
+            amount?: IAmount
+        }
         /** Комментарий к статусу `canceled` */
         cancellation_details?: {
             party: PayoutCancellationParty

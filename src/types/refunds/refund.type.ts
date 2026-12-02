@@ -17,7 +17,7 @@ export namespace Refunds {
         /** Инициатор отмены возврата
          * @see https://yookassa.ru/developers/payment-acceptance/after-the-payment/refunds#declined-refunds-cancellation-details-party
          */
-        party: 'yoo_money' | 'payment_network'
+        party: 'yoo_money' | 'refund_network'
         /** Причина отмены возврата
          * @see https://yookassa.ru/developers/payment-acceptance/after-the-payment/refunds#declined-refunds-cancellation-details-reason
          */
@@ -102,7 +102,10 @@ export namespace Refunds {
         metadata?: Metadata
     }
 
-    export type CreateRefundRequest = Pick<IRefund, 'payment_id' | 'amount' | 'description' | 'sources' | 'deal'> & {
+    export type CreateRefundRequest = Pick<
+        IRefund,
+        'payment_id' | 'amount' | 'description' | 'sources' | 'deal' | 'metadata'
+    > & {
         /**
          * **Данные для чека**
          *
@@ -111,7 +114,7 @@ export namespace Refunds {
          * - компания/ИП со [сторонней кассой](https://yookassa.ru/developers/payment-acceptance/receipts/54fz/other-services/basics) по сценарию [платёж и чек](https://yookassa.ru/developers/payment-acceptance/receipts/54fz/other-services/basics#payment-and-receipt) или [сначала чек](https://yookassa.ru/developers/payment-acceptance/receipts/54fz/other-services/basics#payment-after-receipt);
          * - самозанятый с [автоотправкой чеков](https://yookassa.ru/developers/payment-acceptance/receipts/self-employed/basics).
          */
-        receipt?: Receipts.CreateReceiptType
+        receipt?: Receipts.ReceiptinPaymentType
         /** Детали возврата — зависят от способа оплаты платежа */
         refund_method_data?: ElectronicCertificateRefundMethod
     }

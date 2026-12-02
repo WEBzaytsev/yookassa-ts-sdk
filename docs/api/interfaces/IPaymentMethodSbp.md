@@ -6,7 +6,7 @@
 
 # Interface: IPaymentMethodSbp
 
-Defined in: [src/types/payments/paymentMethod.type.ts:304](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L304)
+Defined in: [src/types/payments/paymentMethod.type.ts:308](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L308)
 
 СБП (Система быстрых платежей)
 
@@ -24,7 +24,7 @@ https://yookassa.ru/developers/payment-acceptance/getting-started/payment-method
 
 > **id**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:217](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L217)
+Defined in: [src/types/payments/paymentMethod.type.ts:221](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L221)
 
 Идентификатор способа оплаты
 
@@ -38,7 +38,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:217](https://github.com/WE
 
 > `optional` **payer\_bank\_details?**: `object`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:309](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L309)
+Defined in: [src/types/payments/paymentMethod.type.ts:313](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L313)
 
 Данные о банке плательщика
 
@@ -66,7 +66,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:309](https://github.com/WE
 
 > **saved**: `boolean`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:219](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L219)
+Defined in: [src/types/payments/paymentMethod.type.ts:223](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L223)
 
 Сохранённый способ оплаты позволяет проводить [безакцептные списания](https://yookassa.ru/developers/payment-acceptance/scenario-extensions/recurring-payments)
 
@@ -80,7 +80,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:219](https://github.com/WE
 
 > `optional` **sbp\_operation\_id?**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:307](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L307)
+Defined in: [src/types/payments/paymentMethod.type.ts:311](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L311)
 
 Идентификатор операции в СБП (НСПК). Обязателен для платежей в статусе succeeded
 
@@ -90,7 +90,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:307](https://github.com/WE
 
 > `optional` **title?**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:221](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L221)
+Defined in: [src/types/payments/paymentMethod.type.ts:225](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L225)
 
 Название способа оплаты
 
@@ -104,7 +104,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:221](https://github.com/WE
 
 > **type**: [`sbp`](../enumerations/PaymentMethodsEnum.md#sbp)
 
-Defined in: [src/types/payments/paymentMethod.type.ts:305](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L305)
+Defined in: [src/types/payments/paymentMethod.type.ts:309](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L309)
 
 #### Overrides
 

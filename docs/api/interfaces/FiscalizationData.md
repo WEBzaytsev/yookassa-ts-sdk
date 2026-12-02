@@ -6,7 +6,7 @@
 
 # Interface: FiscalizationData
 
-Defined in: [src/types/shop.type.ts:32](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/shop.type.ts#L32)
+Defined in: [src/types/shop.type.ts:32](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/shop.type.ts#L32)
 
 Настройки фискализации.
 Есть, если магазин отправляет чеки через ЮKassa.
@@ -17,7 +17,7 @@ Defined in: [src/types/shop.type.ts:32](https://github.com/WEBzaytsev/yookassa-t
 
 > **enabled**: `boolean`
 
-Defined in: [src/types/shop.type.ts:34](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/shop.type.ts#L34)
+Defined in: [src/types/shop.type.ts:34](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/shop.type.ts#L34)
 
 Отправка чеков включена
 
@@ -27,6 +27,6 @@ Defined in: [src/types/shop.type.ts:34](https://github.com/WEBzaytsev/yookassa-t
 
 > **provider**: [`FiscalizationProvider`](../type-aliases/FiscalizationProvider.md)
 
-Defined in: [src/types/shop.type.ts:36](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/shop.type.ts#L36)
+Defined in: [src/types/shop.type.ts:36](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/shop.type.ts#L36)
 
 Провайдер отправки чеков

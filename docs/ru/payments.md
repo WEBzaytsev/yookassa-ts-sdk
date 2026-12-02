@@ -56,7 +56,7 @@ const payments = await sdk.payments.list({
 
 ## Оплата ЖКУ
 
-Для [оплаты жилищно-коммунальных услуг](https://yookassa.ru/developers/payment-acceptance/scenario-extensions/utility-payments) передайте `payment_order_data` в `sdk.payments.create(...)`. Типы: `PaymentOrderData` / `PaymentOrderDataUtilities`.
+Для [оплаты жилищно-коммунальных услуг](https://yookassa.ru/developers/payment-acceptance/scenario-extensions/utility-payments) передайте `payment_order` в `sdk.payments.create(...)`. Типы: `PaymentOrderData` / `PaymentOrderDataUtilities`.
 
 ## Подтверждение платежа
 

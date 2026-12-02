@@ -1,5 +1,5 @@
 import { randomBytes } from 'node:crypto'
-import axios, { type AxiosError, type AxiosRequestConfig, type InternalAxiosRequestConfig } from 'axios'
+import axios, { type AxiosError, AxiosHeaders, type AxiosRequestConfig, type InternalAxiosRequestConfig } from 'axios'
 import * as AxiosLogger from 'axios-logger'
 import rateLimit, { type RateLimitedAxiosInstance } from 'axios-rate-limit'
 import { HttpsProxyAgent } from 'https-proxy-agent'
@@ -59,6 +59,7 @@ function redactSensitiveConfig(config: InternalAxiosRequestConfig): InternalAxio
     }
 
     if (clone.headers) {
+        clone.headers = new AxiosHeaders(clone.headers)
         const authValue = clone.headers.get('Authorization')
         if (typeof authValue === 'string') {
             const prefix = authValue.startsWith('Bearer') ? 'Bearer' : 'Basic'
@@ -184,7 +185,7 @@ type GetRequestOpts<P = object> = IGenReqOpts<P> & {
 
 type PostRequestOpts<P = object, D = object> = IGenReqOpts<P> & {
     method: 'POST'
-    data: D
+    data?: D
 }
 
 type DeleteRequestOpts<P = object> = IGenReqOpts<P> & {
@@ -320,15 +321,14 @@ export class Connector {
 
         // Логи запросов и ответов в debug-режиме
         if (this.debug) {
-            this.axiosInstance.interceptors.request.use(
-                (config) => AxiosLogger.requestLogger(redactSensitiveConfig(config)),
-                AxiosLogger.errorLogger,
-            )
-            this.axiosInstance.interceptors.response.use(
-                (response) =>
-                    AxiosLogger.responseLogger({ ...response, config: redactSensitiveConfig(response.config) }),
-                AxiosLogger.errorLogger,
-            )
+            this.axiosInstance.interceptors.request.use((config) => {
+                AxiosLogger.requestLogger(redactSensitiveConfig(config))
+                return config
+            }, AxiosLogger.errorLogger)
+            this.axiosInstance.interceptors.response.use((response) => {
+                AxiosLogger.responseLogger({ ...response, config: redactSensitiveConfig(response.config) })
+                return response
+            }, AxiosLogger.errorLogger)
         }
     }
 

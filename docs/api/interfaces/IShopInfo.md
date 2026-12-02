@@ -6,7 +6,7 @@
 
 # Interface: IShopInfo
 
-Defined in: [src/types/shop.type.ts:46](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/shop.type.ts#L46)
+Defined in: [src/types/shop.type.ts:46](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/shop.type.ts#L46)
 
 Магазин или шлюз (объект Me).
 
@@ -20,7 +20,7 @@ https://yookassa.ru/developers/api#get_me
 
 > **account\_id**: `string`
 
-Defined in: [src/types/shop.type.ts:48](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/shop.type.ts#L48)
+Defined in: [src/types/shop.type.ts:48](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/shop.type.ts#L48)
 
 ID магазина или шлюза
 
@@ -30,7 +30,7 @@ ID магазина или шлюза
 
 > `optional` **fiscalization?**: [`FiscalizationData`](FiscalizationData.md)
 
-Defined in: [src/types/shop.type.ts:57](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/shop.type.ts#L57)
+Defined in: [src/types/shop.type.ts:57](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/shop.type.ts#L57)
 
 Настройки фискализации.
 Есть при запросе настроек магазина с включённой отправкой чеков.
@@ -41,7 +41,7 @@ Defined in: [src/types/shop.type.ts:57](https://github.com/WEBzaytsev/yookassa-t
 
 > `optional` **fiscalization\_enabled?**: `boolean`
 
-Defined in: [src/types/shop.type.ts:62](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/shop.type.ts#L62)
+Defined in: [src/types/shop.type.ts:62](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/shop.type.ts#L62)
 
 #### Deprecated
 
@@ -54,7 +54,7 @@ Defined in: [src/types/shop.type.ts:62](https://github.com/WEBzaytsev/yookassa-t
 
 > `optional` **itn?**: `string`
 
-Defined in: [src/types/shop.type.ts:72](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/shop.type.ts#L72)
+Defined in: [src/types/shop.type.ts:72](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/shop.type.ts#L72)
 
 ИНН магазина (1–20 цифр).
 Есть при запросе настроек магазина.
@@ -65,7 +65,7 @@ Defined in: [src/types/shop.type.ts:72](https://github.com/WEBzaytsev/yookassa-t
 
 > `optional` **name?**: `string`
 
-Defined in: [src/types/shop.type.ts:82](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/shop.type.ts#L82)
+Defined in: [src/types/shop.type.ts:82](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/shop.type.ts#L82)
 
 Название шлюза в личном кабинете ЮKassa.
 Есть при запросе настроек шлюза.
@@ -76,7 +76,7 @@ Defined in: [src/types/shop.type.ts:82](https://github.com/WEBzaytsev/yookassa-t
 
 > `optional` **payment\_methods?**: [`PaymentMethodsEnum`](../enumerations/PaymentMethodsEnum.md)[]
 
-Defined in: [src/types/shop.type.ts:67](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/shop.type.ts#L67)
+Defined in: [src/types/shop.type.ts:67](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/shop.type.ts#L67)
 
 Доступные способы оплаты.
 Есть при запросе настроек магазина.
@@ -87,7 +87,7 @@ Defined in: [src/types/shop.type.ts:67](https://github.com/WEBzaytsev/yookassa-t
 
 > `optional` **payout\_balance?**: [`IAmount`](IAmount.md)
 
-Defined in: [src/types/shop.type.ts:87](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/shop.type.ts#L87)
+Defined in: [src/types/shop.type.ts:87](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/shop.type.ts#L87)
 
 Баланс шлюза.
 Есть при запросе настроек шлюза.
@@ -98,7 +98,7 @@ Defined in: [src/types/shop.type.ts:87](https://github.com/WEBzaytsev/yookassa-t
 
 > `optional` **payout\_methods?**: [`PayoutMethodType`](../type-aliases/PayoutMethodType.md)[]
 
-Defined in: [src/types/shop.type.ts:77](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/shop.type.ts#L77)
+Defined in: [src/types/shop.type.ts:77](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/shop.type.ts#L77)
 
 Способы получения выплат шлюза.
 Есть при запросе настроек шлюза.
@@ -109,7 +109,7 @@ Defined in: [src/types/shop.type.ts:77](https://github.com/WEBzaytsev/yookassa-t
 
 > **status**: [`ShopStatus`](../type-aliases/ShopStatus.md)
 
-Defined in: [src/types/shop.type.ts:50](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/shop.type.ts#L50)
+Defined in: [src/types/shop.type.ts:50](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/shop.type.ts#L50)
 
 Статус магазина или шлюза
 
@@ -119,6 +119,6 @@ Defined in: [src/types/shop.type.ts:50](https://github.com/WEBzaytsev/yookassa-t
 
 > **test**: `boolean`
 
-Defined in: [src/types/shop.type.ts:52](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/shop.type.ts#L52)
+Defined in: [src/types/shop.type.ts:52](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/shop.type.ts#L52)
 
 Тестовый магазин или шлюз

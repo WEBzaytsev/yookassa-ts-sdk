@@ -6,7 +6,7 @@
 
 # Interface: PayoutToCardDestination
 
-Defined in: [src/types/payouts/payout.type.ts:10](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payout.type.ts#L10)
+Defined in: [src/types/payouts/payout.type.ts:10](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payout.type.ts#L10)
 
 Выплата на банковскую карту (ответ)
 
@@ -16,7 +16,7 @@ Defined in: [src/types/payouts/payout.type.ts:10](https://github.com/WEBzaytsev/
 
 > **card**: `object`
 
-Defined in: [src/types/payouts/payout.type.ts:12](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payout.type.ts#L12)
+Defined in: [src/types/payouts/payout.type.ts:12](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payout.type.ts#L12)
 
 #### card\_type
 
@@ -54,4 +54,4 @@ Defined in: [src/types/payouts/payout.type.ts:12](https://github.com/WEBzaytsev/
 
 > **type**: `"bank_card"`
 
-Defined in: [src/types/payouts/payout.type.ts:11](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payout.type.ts#L11)
+Defined in: [src/types/payouts/payout.type.ts:11](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payout.type.ts#L11)

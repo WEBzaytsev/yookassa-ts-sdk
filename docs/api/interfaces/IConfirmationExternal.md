@@ -6,7 +6,7 @@
 
 # Interface: IConfirmationExternal
 
-Defined in: [src/types/payments/paymentsConfirmation.type.ts:93](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentsConfirmation.type.ts#L93)
+Defined in: [src/types/payments/paymentsConfirmation.type.ts:93](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentsConfirmation.type.ts#L93)
 
 **Сценарий External**
 
@@ -23,7 +23,7 @@ Defined in: [src/types/payments/paymentsConfirmation.type.ts:93](https://github.
 
 > `optional` **locale?**: [`LocaleEnum`](../enumerations/LocaleEnum.md)
 
-Defined in: [src/types/payments/paymentsConfirmation.type.ts:23](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentsConfirmation.type.ts#L23)
+Defined in: [src/types/payments/paymentsConfirmation.type.ts:23](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentsConfirmation.type.ts#L23)
 
 Язык интерфейса, писем и SMS (ISO/IEC 15897): `ru_RU`, `en_US`. Регистр важен
 
@@ -37,7 +37,7 @@ Defined in: [src/types/payments/paymentsConfirmation.type.ts:23](https://github.
 
 > **type**: `"external"`
 
-Defined in: [src/types/payments/paymentsConfirmation.type.ts:94](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentsConfirmation.type.ts#L94)
+Defined in: [src/types/payments/paymentsConfirmation.type.ts:94](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentsConfirmation.type.ts#L94)
 
 Код сценария подтверждения
 

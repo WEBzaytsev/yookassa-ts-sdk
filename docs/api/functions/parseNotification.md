@@ -8,7 +8,7 @@
 
 > **parseNotification**(`body`): [`WebhookNotification`](../interfaces/WebhookNotification.md)
 
-Defined in: [src/webhooks/notification.ts:261](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/webhooks/notification.ts#L261)
+Defined in: [src/webhooks/notification.ts:261](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/webhooks/notification.ts#L261)
 
 Парсит и валидирует входящее уведомление YooKassa.
 

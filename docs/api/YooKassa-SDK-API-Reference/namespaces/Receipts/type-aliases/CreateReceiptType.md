@@ -6,9 +6,9 @@
 
 # Type Alias: CreateReceiptType
 
-> **CreateReceiptType** = `Pick`\<[`IReceipt`](../interfaces/IReceipt.md), `"type"` \| `"payment_id"` \| `"refund_id"` \| `"items"` \| `"tax_system_code"` \| `"receipt_industry_details"` \| `"receipt_operational_details"` \| `"on_behalf_of"`\> & `object`
+> **CreateReceiptType** = `Omit`\<`Pick`\<[`IReceipt`](../interfaces/IReceipt.md), `"type"` \| `"payment_id"` \| `"refund_id"` \| `"items"` \| `"tax_system_code"` \| `"receipt_industry_details"` \| `"receipt_operational_details"` \| `"on_behalf_of"` \| `"timezone"` \| `"internet"` \| `"fiscalization_process_options"`\>, `"items"`\> & `object`
 
-Defined in: [src/types/receipt/receipt.type.ts:96](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/receipt.type.ts#L96)
+Defined in: [src/types/receipt/receipt.type.ts:106](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/receipt.type.ts#L106)
 
 ## Type Declaration
 
@@ -35,6 +35,12 @@ Defined in: [src/types/receipt/receipt.type.ts:96](https://github.com/WEBzaytsev
 > **customer**: [`Customer`](../../../../type-aliases/Customer.md)
 
 Данные пользователя. Минимум контактов: для Чеков ЮKassa — `customer.email`; иначе — `customer.email` или `customer.phone`.
+
+### items
+
+> **items**: [`PostReceiptItem`](../../Items/interfaces/PostReceiptItem.md)[]
+
+Товары в отдельном чеке
 
 ### send
 

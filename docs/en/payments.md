@@ -56,7 +56,7 @@ Nested time filters are sent as query parameters in dot notation (`created_at.gt
 
 ## Utility payments (housing & utilities)
 
-For [utility (ЖКХ) payments](https://yookassa.ru/developers/payment-acceptance/scenario-extensions/utility-payments), include `payment_order_data` in `sdk.payments.create(...)`. See the exported types `PaymentOrderData` and `PaymentOrderDataUtilities`.
+For [utility (ЖКХ) payments](https://yookassa.ru/developers/payment-acceptance/scenario-extensions/utility-payments), include `payment_order` in `sdk.payments.create(...)`. See the exported types `PaymentOrderData` and `PaymentOrderDataUtilities`.
 
 ## Capture Payment
 

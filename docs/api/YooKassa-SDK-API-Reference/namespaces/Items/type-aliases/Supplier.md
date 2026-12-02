@@ -8,7 +8,7 @@
 
 > **Supplier** = `object`
 
-Defined in: [src/types/receipt/item.type.ts:79](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L79)
+Defined in: [src/types/receipt/item.type.ts:79](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L79)
 
 Поставщик товара или услуги (тег 54 ФЗ — 1224).
 Для сценария [Сначала платёж, потом чек](https://yookassa.ru/developers/payment-acceptance/receipts/54fz/other-services/basics#receipt-after-payment).
@@ -19,17 +19,17 @@ Defined in: [src/types/receipt/item.type.ts:79](https://github.com/WEBzaytsev/yo
 
 > `optional` **inn?**: `string`
 
-Defined in: [src/types/receipt/item.type.ts:88](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L88)
+Defined in: [src/types/receipt/item.type.ts:88](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L88)
 
 ИНН поставщика, маскированный (тег 54 ФЗ — 1226). Пример: `***`. Обязателен с ФФД 1.05
 
 ***
 
-### name
+### name?
 
-> **name**: `string`
+> `optional` **name?**: `string`
 
-Defined in: [src/types/receipt/item.type.ts:81](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L81)
+Defined in: [src/types/receipt/item.type.ts:81](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L81)
 
 Наименование поставщика (тег 54 ФЗ — 1225). Обязателен с ФФД 1.1
 
@@ -39,7 +39,7 @@ Defined in: [src/types/receipt/item.type.ts:81](https://github.com/WEBzaytsev/yo
 
 > `optional` **phone?**: `string`
 
-Defined in: [src/types/receipt/item.type.ts:86](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L86)
+Defined in: [src/types/receipt/item.type.ts:86](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L86)
 
 Телефон поставщика (тег 54 ФЗ — 1171).
 Формат ITU-T E.164. Обязателен с ФФД 1.1.

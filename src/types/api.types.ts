@@ -1,5 +1,6 @@
 import type { Payments } from './payments/payment.type'
 import type { PaymentMethodsEnum } from './payments/paymentMethod.type'
+import type { Receipts } from './receipt/receipt.type'
 import type { Refunds } from './refunds/refund.type'
 
 /** Фильтр по времени. Формат ISO 8601. Пример: `created_at.gte=2018-07-18T10:51:18.139Z` */
@@ -57,11 +58,13 @@ export type GetRefundListFilter = Omit<GetPaymentListFilter, 'captured_at' | 'pa
     status?: Refunds.RefundStatus
 }
 
-export type GetReceiptListFilter = Pick<GetRefundListFilter, 'payment_id' | 'cursor'> & {
+export type GetReceiptListFilter = Pick<GetRefundListFilter, 'payment_id' | 'created_at' | 'limit' | 'cursor'> & {
     /** ID возврата — все чеки по возврату. Передайте либо `payment_id`, либо `refund_id`.
      * @example `refund_id=1da5c87d-0984-50e8-a7f3-8de646dd9ec9`
      */
     refund_id?: string
+    /** Статус регистрации чека */
+    status?: Receipts.ReceiptStatus
 }
 
 export type GetListResponse<T> = {

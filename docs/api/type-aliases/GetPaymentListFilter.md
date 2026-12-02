@@ -8,7 +8,7 @@
 
 > **GetPaymentListFilter** = `object`
 
-Defined in: [src/types/api.types.ts:17](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L17)
+Defined in: [src/types/api.types.ts:18](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L18)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [src/types/api.types.ts:17](https://github.com/WEBzaytsev/yookassa-t
 
 > `optional` **captured\_at?**: [`DateFilter`](DateFilter.md)
 
-Defined in: [src/types/api.types.ts:21](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L21)
+Defined in: [src/types/api.types.ts:22](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L22)
 
 Фильтр по времени подтверждения
 
@@ -26,7 +26,7 @@ Defined in: [src/types/api.types.ts:21](https://github.com/WEBzaytsev/yookassa-t
 
 > `optional` **created\_at?**: [`DateFilter`](DateFilter.md)
 
-Defined in: [src/types/api.types.ts:19](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L19)
+Defined in: [src/types/api.types.ts:20](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L20)
 
 Фильтр по времени создания
 
@@ -36,7 +36,7 @@ Defined in: [src/types/api.types.ts:19](https://github.com/WEBzaytsev/yookassa-t
 
 > `optional` **cursor?**: `string`
 
-Defined in: [src/types/api.types.ts:42](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L42)
+Defined in: [src/types/api.types.ts:43](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L43)
 
 Указатель на следующий фрагмент списка — значение `next_cursor` из предыдущего ответа.
 Используйте, если объектов больше, чем `limit`.
@@ -57,7 +57,7 @@ Defined in: [src/types/api.types.ts:42](https://github.com/WEBzaytsev/yookassa-t
 
 > `optional` **limit?**: `number`
 
-Defined in: [src/types/api.types.ts:35](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L35)
+Defined in: [src/types/api.types.ts:36](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L36)
 
 Число объектов в ответе: от 1 до 100.
 
@@ -79,7 +79,7 @@ Defined in: [src/types/api.types.ts:35](https://github.com/WEBzaytsev/yookassa-t
 
 > `optional` **payment\_method?**: [`PaymentMethodsEnum`](../enumerations/PaymentMethodsEnum.md)
 
-Defined in: [src/types/api.types.ts:26](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L26)
+Defined in: [src/types/api.types.ts:27](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L27)
 
 Фильтр по [способу оплаты](https://yookassa.ru/developers/payment-acceptance/getting-started/payment-methods#all)
 
@@ -95,7 +95,7 @@ Defined in: [src/types/api.types.ts:26](https://github.com/WEBzaytsev/yookassa-t
 
 > `optional` **status?**: [`PaymentStatus`](../YooKassa-SDK-API-Reference/namespaces/Payments/type-aliases/PaymentStatus.md)
 
-Defined in: [src/types/api.types.ts:29](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L29)
+Defined in: [src/types/api.types.ts:30](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L30)
 
 Фильтр по статусу платежа
 

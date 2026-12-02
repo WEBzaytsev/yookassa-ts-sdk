@@ -6,7 +6,7 @@
 
 # ~~Interface: PaymentMethodDataQiwi~~
 
-Defined in: [src/types/payments/paymentMethod.type.ts:432](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L432)
+Defined in: [src/types/payments/paymentMethod.type.ts:465](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L465)
 
 Данные для оплаты через QIWI Кошелек
 
@@ -20,7 +20,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:432](https://github.com/WE
 
 > `optional` **phone?**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:435](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L435)
+Defined in: [src/types/payments/paymentMethod.type.ts:468](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L468)
 
 Телефон аккаунта QIWI
 
@@ -30,4 +30,4 @@ Defined in: [src/types/payments/paymentMethod.type.ts:435](https://github.com/WE
 
 > **type**: `"qiwi"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:433](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L433)
+Defined in: [src/types/payments/paymentMethod.type.ts:466](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L466)

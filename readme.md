@@ -140,6 +140,23 @@ Use the **payout gateway** `shop_id` and `secret_key` from your YooKassa dashboa
 | `sdk.invoices.create(data, idempotenceKey?)` | Create an invoice |
 | `sdk.invoices.load(id)` | Get an invoice by ID |
 
+### POS links
+
+| Method | Description |
+| --- | --- |
+| `sdk.posLinks.list(filter?)` | List POS links |
+| `sdk.posLinks.create(data, idempotenceKey?)` | Activate a POS link |
+| `sdk.posLinks.load(id)` | Get a POS link by ID |
+| `sdk.posLinks.changeRecipient(id, data, key?)` | Change the linked store location |
+| `sdk.posLinks.activate(id)` | Reactivate a POS link |
+| `sdk.posLinks.deactivate(id)` | Deactivate a POS link |
+
+### Marking codes
+
+| Method | Description |
+| --- | --- |
+| `sdk.markCodeVerifications.create(data, idempotenceKey?)` | Verify marking codes in permissive mode |
+
 ### Webhooks
 
 CRUD methods (`create`, `list`, `delete`) require an OAuth token. `verify*` methods work with the standard API key.
@@ -153,11 +170,11 @@ CRUD methods (`create`, `list`, `delete`) require an OAuth token. `verify*` meth
 | `sdk.webhooks.verifyPayment(body)` | Parse and re-fetch a payment notification |
 | `sdk.webhooks.verifyRefund(body)` | Parse and re-fetch a refund notification |
 
-### Shop (OAuth required)
+### Shop or gateway
 
 | Method | Description |
 | --- | --- |
-| `sdk.shop.info()` | Get shop information |
+| `sdk.shop.info(onBehalfOf?)` | Get shop or gateway information |
 
 ## Error Handling
 
@@ -179,7 +196,7 @@ try {
 
 - [x] **Payouts** — create, load, list, search
 - [x] **Deals, personal data, SBP banks, invoices, saved payment methods** — see API tables above
-- [ ] **Self-Employed** — dedicated scenarios beyond generic payout types
+- [x] **POS links and marking-code verification** — see API tables above
 
 ## Maintainer
 

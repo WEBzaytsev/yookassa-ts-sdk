@@ -6,7 +6,7 @@
 
 # Interface: PaymentMethodDataSberBnpl
 
-Defined in: [src/types/payments/paymentMethod.type.ts:505](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L505)
+Defined in: [src/types/payments/paymentMethod.type.ts:556](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L556)
 
 Данные для оплаты через «Плати частями» (BNPL от СберБанка)
 
@@ -20,7 +20,7 @@ https://yookassa.ru/developers/payment-acceptance/integration-scenarios/manual-i
 
 > `optional` **phone?**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:508](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L508)
+Defined in: [src/types/payments/paymentMethod.type.ts:559](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L559)
 
 Телефон для авторизации в сервисе — опционально, можно ввести на странице YooKassa
 
@@ -30,4 +30,4 @@ Defined in: [src/types/payments/paymentMethod.type.ts:508](https://github.com/WE
 
 > **type**: `"sber_bnpl"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:506](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L506)
+Defined in: [src/types/payments/paymentMethod.type.ts:557](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L557)

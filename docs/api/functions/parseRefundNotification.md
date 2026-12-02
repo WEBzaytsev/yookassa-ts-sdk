@@ -8,7 +8,7 @@
 
 > **parseRefundNotification**(`body`): [`RefundNotification`](../type-aliases/RefundNotification.md)
 
-Defined in: [src/webhooks/notification.ts:309](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/webhooks/notification.ts#L309)
+Defined in: [src/webhooks/notification.ts:309](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/webhooks/notification.ts#L309)
 
 Парсит уведомления о возвратах.
 

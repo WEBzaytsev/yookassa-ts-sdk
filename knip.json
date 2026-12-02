@@ -1,5 +1,6 @@
 {
   "$schema": "https://unpkg.com/knip@latest/schema.json",
   "ignore": ["src/tests/**"],
+  "ignoreDependencies": ["@typescript/typescript6"],
   "exclude": ["enumMembers"]
 }

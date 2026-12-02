@@ -6,15 +6,15 @@
 
 # Type Alias: CreateRefundRequest
 
-> **CreateRefundRequest** = `Pick`\<[`IRefund`](../interfaces/IRefund.md), `"payment_id"` \| `"amount"` \| `"description"` \| `"sources"` \| `"deal"`\> & `object`
+> **CreateRefundRequest** = `Pick`\<[`IRefund`](../interfaces/IRefund.md), `"payment_id"` \| `"amount"` \| `"description"` \| `"sources"` \| `"deal"` \| `"metadata"`\> & `object`
 
-Defined in: [src/types/refunds/refund.type.ts:105](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/refunds/refund.type.ts#L105)
+Defined in: [src/types/refunds/refund.type.ts:105](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/refunds/refund.type.ts#L105)
 
 ## Type Declaration
 
 ### receipt?
 
-> `optional` **receipt?**: [`CreateReceiptType`](../../Receipts/type-aliases/CreateReceiptType.md)
+> `optional` **receipt?**: [`ReceiptinPaymentType`](../../Receipts/type-aliases/ReceiptinPaymentType.md)
 
 **Данные для чека**
 

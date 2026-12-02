@@ -6,7 +6,7 @@
 
 # Interface: GetPayoutSearchFilter
 
-Defined in: [src/types/payouts/payoutSearchFilter.type.ts:9](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payoutSearchFilter.type.ts#L9)
+Defined in: [src/types/payouts/payoutSearchFilter.type.ts:9](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payoutSearchFilter.type.ts#L9)
 
 Фильтр поиска выплат (`GET /payouts/search`).
 Только за последние 3 месяца; в query `metadata` — точное совпадение одной пары ключ–значение.
@@ -21,7 +21,7 @@ https://yookassa.ru/developers/api#search_payouts
 
 > `optional` **created\_at?**: [`DateFilter`](../type-aliases/DateFilter.md)
 
-Defined in: [src/types/payouts/payoutSearchFilter.type.ts:10](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payoutSearchFilter.type.ts#L10)
+Defined in: [src/types/payouts/payoutSearchFilter.type.ts:10](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payoutSearchFilter.type.ts#L10)
 
 ***
 
@@ -29,7 +29,7 @@ Defined in: [src/types/payouts/payoutSearchFilter.type.ts:10](https://github.com
 
 > `optional` **cursor?**: `string`
 
-Defined in: [src/types/payouts/payoutSearchFilter.type.ts:16](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payoutSearchFilter.type.ts#L16)
+Defined in: [src/types/payouts/payoutSearchFilter.type.ts:16](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payoutSearchFilter.type.ts#L16)
 
 ***
 
@@ -37,7 +37,7 @@ Defined in: [src/types/payouts/payoutSearchFilter.type.ts:16](https://github.com
 
 > `optional` **limit?**: `number`
 
-Defined in: [src/types/payouts/payoutSearchFilter.type.ts:15](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payoutSearchFilter.type.ts#L15)
+Defined in: [src/types/payouts/payoutSearchFilter.type.ts:15](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payoutSearchFilter.type.ts#L15)
 
 ***
 
@@ -45,6 +45,6 @@ Defined in: [src/types/payouts/payoutSearchFilter.type.ts:15](https://github.com
 
 > `optional` **metadata?**: [`Metadata`](Metadata.md)
 
-Defined in: [src/types/payouts/payoutSearchFilter.type.ts:14](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payouts/payoutSearchFilter.type.ts#L14)
+Defined in: [src/types/payouts/payoutSearchFilter.type.ts:14](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payouts/payoutSearchFilter.type.ts#L14)
 
 Ровно одна пара «ключ–значение» (ограничение API).

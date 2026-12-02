@@ -6,7 +6,7 @@
 
 # Interface: CapturePaymentRequest
 
-Defined in: [src/types/payments/payment.type.ts:293](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/payment.type.ts#L293)
+Defined in: [src/types/payments/payment.type.ts:298](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/payment.type.ts#L298)
 
 Подтверждение двухстадийного платежа (списание).
 
@@ -20,7 +20,7 @@ https://yookassa.ru/developers/api#capture_payment
 
 > `optional` **airline?**: [`IAirline`](../../../../type-aliases/IAirline.md)
 
-Defined in: [src/types/payments/payment.type.ts:302](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/payment.type.ts#L302)
+Defined in: [src/types/payments/payment.type.ts:307](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/payment.type.ts#L307)
 
 Данные авиабилетов. Только для карты
 
@@ -30,10 +30,20 @@ Defined in: [src/types/payments/payment.type.ts:302](https://github.com/WEBzayts
 
 > `optional` **amount?**: [`IAmount`](../../../../interfaces/IAmount.md)
 
-Defined in: [src/types/payments/payment.type.ts:298](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/payment.type.ts#L298)
+Defined in: [src/types/payments/payment.type.ts:303](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/payment.type.ts#L303)
 
 Сумма списания. Меньше авторизованной — частичное подтверждение.
 Без поля — полная сумма.
+
+***
+
+### deal?
+
+> `optional` **deal?**: `Pick`\<[`DealType`](../type-aliases/DealType.md), `"settlements"`\>
+
+Defined in: [src/types/payments/payment.type.ts:322](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/payment.type.ts#L322)
+
+Распределение денег в Безопасной сделке при частичном подтверждении
 
 ***
 
@@ -41,7 +51,7 @@ Defined in: [src/types/payments/payment.type.ts:298](https://github.com/WEBzayts
 
 > `optional` **receipt?**: [`ReceiptinPaymentType`](../../Receipts/type-aliases/ReceiptinPaymentType.md)
 
-Defined in: [src/types/payments/payment.type.ts:300](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/payment.type.ts#L300)
+Defined in: [src/types/payments/payment.type.ts:305](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/payment.type.ts#L305)
 
 Данные чека по 54-ФЗ
 
@@ -51,7 +61,7 @@ Defined in: [src/types/payments/payment.type.ts:300](https://github.com/WEBzayts
 
 > `optional` **transfers?**: `object`[]
 
-Defined in: [src/types/payments/payment.type.ts:304](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/payment.type.ts#L304)
+Defined in: [src/types/payments/payment.type.ts:309](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/payment.type.ts#L309)
 
 Распределение при сплитовании
 

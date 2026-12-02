@@ -1,5 +1,6 @@
 import type { paymentCancelReasonMap } from '../../dictionaries'
 import type { IAmount, Metadata } from '../general.types'
+import type { PosLinkPaymentData } from '../posLink.type'
 import type { Receipts } from '../receipt'
 import type { Receiver } from '../receiver.type'
 import type { IAirline } from './airline.type'
@@ -77,6 +78,11 @@ export namespace Payments {
         status: PaymentStatus
         /** Комиссия платформы, удерживаемая с магазина */
         platform_fee_amount: IAmount
+    }
+
+    /** Распределение денег при создании платежа */
+    export type TransferDataPayment = Pick<TransferPayment, 'account_id' | 'amount' | 'description' | 'metadata'> & {
+        platform_fee_amount?: IAmount
     }
 
     export type DealType = {
@@ -228,15 +234,12 @@ export namespace Payments {
      */
     export type CreatePaymentRequest = Pick<
         IPayment,
-        | 'amount'
-        | 'description'
-        | 'recipient'
-        | 'confirmation'
-        | 'metadata'
-        | 'transfers'
-        | 'deal'
-        | 'merchant_customer_id'
+        'amount' | 'description' | 'confirmation' | 'metadata' | 'deal' | 'merchant_customer_id'
     > & {
+        /** Получатель платежа при разделении потоков */
+        recipient?: Pick<IRecipient, 'gateway_id'>
+        /** Распределение денег между магазинами */
+        transfers?: TransferDataPayment[]
         /**
          * **Данные для чека**
          *
@@ -283,7 +286,9 @@ export namespace Payments {
          * Платёжное поручение ЖКХ.
          * @see https://yookassa.ru/developers/payment-acceptance/scenario-extensions/utility-payments
          */
-        payment_order_data?: PaymentOrderData
+        payment_order?: PaymentOrderData
+        /** Данные кассовой ссылки для офлайн-платежа */
+        pos_link?: PosLinkPaymentData
     }
 
     /**
@@ -313,5 +318,7 @@ export namespace Payments {
             /** Произвольные данные */
             metadata?: Metadata
         }>
+        /** Распределение денег в Безопасной сделке при частичном подтверждении */
+        deal?: Pick<DealType, 'settlements'>
     }
 }

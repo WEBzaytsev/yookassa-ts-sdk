@@ -6,7 +6,7 @@
 
 # Interface: PaymentMethodDataTinkoff
 
-Defined in: [src/types/payments/paymentMethod.type.ts:456](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L456)
+Defined in: [src/types/payments/paymentMethod.type.ts:489](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L489)
 
 Данные для оплаты через Тинькофф (T-Pay)
 
@@ -16,4 +16,4 @@ Defined in: [src/types/payments/paymentMethod.type.ts:456](https://github.com/WE
 
 > **type**: `"tinkoff_bank"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:457](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L457)
+Defined in: [src/types/payments/paymentMethod.type.ts:490](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L490)

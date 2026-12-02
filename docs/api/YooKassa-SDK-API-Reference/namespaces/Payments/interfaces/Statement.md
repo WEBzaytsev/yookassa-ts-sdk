@@ -6,7 +6,7 @@
 
 # Interface: Statement
 
-Defined in: [src/types/payments/payment.type.ts:219](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/payment.type.ts#L219)
+Defined in: [src/types/payments/payment.type.ts:225](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/payment.type.ts#L225)
 
 Справка (квитанция) после оплаты.
 
@@ -20,7 +20,7 @@ https://yookassa.ru/developers/payment-acceptance/getting-started/selecting-inte
 
 > **delivery\_method**: [`StatementDeliveryMethod`](StatementDeliveryMethod.md)
 
-Defined in: [src/types/payments/payment.type.ts:223](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/payment.type.ts#L223)
+Defined in: [src/types/payments/payment.type.ts:229](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/payment.type.ts#L229)
 
 Способ доставки
 
@@ -30,6 +30,6 @@ Defined in: [src/types/payments/payment.type.ts:223](https://github.com/WEBzayts
 
 > **type**: `"payment_overview"`
 
-Defined in: [src/types/payments/payment.type.ts:221](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/payment.type.ts#L221)
+Defined in: [src/types/payments/payment.type.ts:227](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/payment.type.ts#L227)
 
 Тип справки. Сейчас только `payment_overview` — квитанция по платежу

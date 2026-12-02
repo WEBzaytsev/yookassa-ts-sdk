@@ -6,7 +6,7 @@
 
 # ~~Interface: IPaymentMethodAlfabank~~
 
-Defined in: [src/types/payments/paymentMethod.type.ts:274](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L274)
+Defined in: [src/types/payments/paymentMethod.type.ts:278](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L278)
 
 Альфа-Клик
 
@@ -20,7 +20,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:274](https://github.com/WE
 
 > `optional` **login?**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:277](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L277)
+Defined in: [src/types/payments/paymentMethod.type.ts:281](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L281)
 
 Логин в Альфа-Клике (привязанный телефон или дополнительный логин). Обязателен для сценария External
 
@@ -30,4 +30,4 @@ Defined in: [src/types/payments/paymentMethod.type.ts:277](https://github.com/WE
 
 > **type**: [`alfabank`](../enumerations/PaymentMethodsEnum.md#alfabank)
 
-Defined in: [src/types/payments/paymentMethod.type.ts:275](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L275)
+Defined in: [src/types/payments/paymentMethod.type.ts:279](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L279)

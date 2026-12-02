@@ -6,7 +6,7 @@
 
 # Interface: PaymentMethodDataSbp
 
-Defined in: [src/types/payments/paymentMethod.type.ts:473](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L473)
+Defined in: [src/types/payments/paymentMethod.type.ts:506](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L506)
 
 Данные для оплаты через СБП
 
@@ -16,4 +16,4 @@ Defined in: [src/types/payments/paymentMethod.type.ts:473](https://github.com/WE
 
 > **type**: `"sbp"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:474](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L474)
+Defined in: [src/types/payments/paymentMethod.type.ts:507](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L507)

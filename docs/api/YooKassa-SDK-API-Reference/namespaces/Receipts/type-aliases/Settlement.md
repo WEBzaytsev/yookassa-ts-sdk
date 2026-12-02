@@ -8,7 +8,7 @@
 
 > **Settlement** = `object`
 
-Defined in: [src/types/receipt/receipt.type.ts:31](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/receipt.type.ts#L31)
+Defined in: [src/types/receipt/receipt.type.ts:31](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/receipt.type.ts#L31)
 
 Расчёт
 
@@ -18,7 +18,7 @@ Defined in: [src/types/receipt/receipt.type.ts:31](https://github.com/WEBzaytsev
 
 > **amount**: [`IAmount`](../../../../interfaces/IAmount.md)
 
-Defined in: [src/types/receipt/receipt.type.ts:35](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/receipt.type.ts#L35)
+Defined in: [src/types/receipt/receipt.type.ts:35](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/receipt.type.ts#L35)
 
 Сумма
 
@@ -28,6 +28,6 @@ Defined in: [src/types/receipt/receipt.type.ts:35](https://github.com/WEBzaytsev
 
 > **type**: [`SettlementType`](SettlementType.md)
 
-Defined in: [src/types/receipt/receipt.type.ts:33](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/receipt.type.ts#L33)
+Defined in: [src/types/receipt/receipt.type.ts:33](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/receipt.type.ts#L33)
 
 Тип расчёта

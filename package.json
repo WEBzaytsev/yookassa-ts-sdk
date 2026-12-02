@@ -41,7 +41,7 @@
     ],
     "private": false,
     "license": "MIT",
-    "packageManager": "pnpm@9.15.4",
+    "packageManager": "pnpm@12.25.1",
     "main": "./dist/index.js",
     "module": "./dist/index.mjs",
     "types": "./dist/index.d.ts",
@@ -76,30 +76,23 @@
         "format": "biome format --write src/",
         "knip": "knip",
         "check": "pnpm run knip && pnpm run lint && tsc --noEmit",
-        "docs:api": "typedoc"
+        "docs:api": "pnpm --dir tools/typedoc run generate"
     },
     "engines": {
         "node": ">=22.0.0"
     },
     "dependencies": {
-        "axios": "1.18.0",
-        "axios-logger": "2.8.1",
+        "axios": "^1.22.0",
+        "axios-logger": "^2.8.1",
         "axios-rate-limit": "1.9.0",
-        "https-proxy-agent": "9.1.0"
+        "https-proxy-agent": "^9.1.0"
     },
     "devDependencies": {
-        "@biomejs/biome": "2.5.0",
-        "@types/node": "26.0.0",
-        "knip": "6.18.0",
-        "tsup": "8.5.1",
-        "typedoc": "0.28.19",
-        "typedoc-plugin-markdown": "4.12.0",
-        "typescript": "6.0.3"
-    },
-    "pnpm": {
-        "overrides": {
-            "esbuild": "0.28.1"
-        },
-        "onlyBuiltDependencies": ["esbuild"]
+        "@biomejs/biome": "2.6.9",
+        "@types/node": "^26.6.11",
+        "@typescript/typescript6": "6.0.2",
+        "knip": "^6.50.0",
+        "tsup": "^9.0.0",
+        "typescript": "7.0.2"
     }
 }

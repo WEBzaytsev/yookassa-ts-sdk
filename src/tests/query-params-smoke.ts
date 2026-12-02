@@ -23,4 +23,11 @@ const q3 = serializeYooKassaListParams({
 assert.match(q3, /metadata(%5B|\[)operation_id(%5D|\])=e2ab2e1c-776d-4376-aba8-d2099243d1f6/)
 assert.doesNotMatch(q3, /metadata\.operation_id=/)
 
+const q4 = serializeYooKassaListParams({
+    recipient: { gateway_id: 'gateway-id' },
+    provider_pos_link_id: 'provider-link-id',
+})
+assert.match(q4, /(^|&)recipient\.gateway_id=gateway-id(?:&|$)/)
+assert.match(q4, /(^|&)provider_pos_link_id=provider-link-id(?:&|$)/)
+
 console.log('query-params smoke ok')

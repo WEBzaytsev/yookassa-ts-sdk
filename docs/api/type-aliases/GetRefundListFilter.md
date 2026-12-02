@@ -8,7 +8,7 @@
 
 > **GetRefundListFilter** = `Omit`\<[`GetPaymentListFilter`](GetPaymentListFilter.md), `"captured_at"` \| `"payment_method"`\> & `object`
 
-Defined in: [src/types/api.types.ts:45](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L45)
+Defined in: [src/types/api.types.ts:46](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L46)
 
 ## Type Declaration
 

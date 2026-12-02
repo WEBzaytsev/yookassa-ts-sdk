@@ -8,7 +8,7 @@
 
 > **GetListResponse**\<`T`\> = `object`
 
-Defined in: [src/types/api.types.ts:67](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L67)
+Defined in: [src/types/api.types.ts:70](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L70)
 
 ## Type Parameters
 
@@ -22,7 +22,7 @@ Defined in: [src/types/api.types.ts:67](https://github.com/WEBzaytsev/yookassa-t
 
 > **items**: `T`[]
 
-Defined in: [src/types/api.types.ts:70](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L70)
+Defined in: [src/types/api.types.ts:73](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L73)
 
 Массив объектов
 
@@ -32,7 +32,7 @@ Defined in: [src/types/api.types.ts:70](https://github.com/WEBzaytsev/yookassa-t
 
 > `optional` **next\_cursor?**: `string`
 
-Defined in: [src/types/api.types.ts:72](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L72)
+Defined in: [src/types/api.types.ts:75](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L75)
 
 Указатель на следующий фрагмент списка
 
@@ -42,4 +42,4 @@ Defined in: [src/types/api.types.ts:72](https://github.com/WEBzaytsev/yookassa-t
 
 > **type**: `"list"`
 
-Defined in: [src/types/api.types.ts:68](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L68)
+Defined in: [src/types/api.types.ts:71](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L71)

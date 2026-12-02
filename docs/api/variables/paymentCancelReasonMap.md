@@ -8,7 +8,7 @@
 
 > `const` **paymentCancelReasonMap**: `object`
 
-Defined in: [src/dictionaries.ts:7](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/dictionaries.ts#L7)
+Defined in: [src/dictionaries.ts:7](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/dictionaries.ts#L7)
 
 **Причины отмены платежа**
 
@@ -80,9 +80,17 @@ Defined in: [src/dictionaries.ts:7](https://github.com/WEBzaytsev/yookassa-ts-sd
 
 > **issuer\_unavailable**: `string` = `'Эмитент платёжного средства недоступен. При повторной оплате предложите другое средство'`
 
+### loan\_application\_expired
+
+> **loan\_application\_expired**: `string` = `'Истёк срок действия заявки на кредит или рассрочку. Создайте новый платёж с новым ключом идемпотентности'`
+
 ### loan\_declined
 
 > **loan\_declined**: `string` = `'Банк отклонил заявку на кредит или рассрочку. При повторной оплате предложите другое средство или уточнение в банке'`
+
+### loan\_declined\_by\_payer
+
+> **loan\_declined\_by\_payer**: `string` = `'Пользователь отказался от кредита или рассрочки. Для повторной оплаты создайте новый платёж с новым ключом идемпотентности'`
 
 ### payment\_method\_limit\_exceeded
 

@@ -8,7 +8,7 @@
 
 > **clearYooKassaCache**(`shopId?`): `void`
 
-Defined in: [src/client/sdk.ts:857](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/client/sdk.ts#L857)
+Defined in: [src/client/sdk.ts:944](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/sdk.ts#L944)
 
 Очищает кэш экземпляров SDK.
 Полезно при смене credentials или для освобождения памяти.

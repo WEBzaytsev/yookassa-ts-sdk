@@ -1,0 +1,11 @@
+diff --git a/dist/rollup.js b/dist/rollup.js
+index 114ded6aee9ebcb36fa569ab2bc40e265a2ed658..9374b13865e3dfc75f5ce5234e5156e0dd2a9f69 100644
+--- a/dist/rollup.js
++++ b/dist/rollup.js
+@@ -9670,3 +9670,5 @@
+ var _worker_threads = require('worker_threads');
+ var _path = require('path'); var _path2 = _interopRequireDefault(_path);
+-var _typescript = require('typescript'); var _typescript2 = _interopRequireDefault(_typescript);
++var _typescript = require('typescript');
++if (typeof _typescript.parseJsonConfigFileContent !== "function") _typescript = require('@typescript/typescript6');
++var _typescript2 = _interopRequireDefault(_typescript);

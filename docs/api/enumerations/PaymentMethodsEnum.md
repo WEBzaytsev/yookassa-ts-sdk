@@ -6,7 +6,7 @@
 
 # Enumeration: PaymentMethodsEnum
 
-Defined in: [src/types/payments/paymentMethod.type.ts:24](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L24)
+Defined in: [src/types/payments/paymentMethod.type.ts:25](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L25)
 
 ## Enumeration Members
 
@@ -14,7 +14,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:24](https://github.com/WEB
 
 > **alfa\_pay**: `"alfa_pay"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:71](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L71)
+Defined in: [src/types/payments/paymentMethod.type.ts:75](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L75)
 
 Alfa Pay
 
@@ -24,7 +24,7 @@ Alfa Pay
 
 > **alfabank**: `"alfabank"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:44](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L44)
+Defined in: [src/types/payments/paymentMethod.type.ts:45](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L45)
 
 Альфа-Клик
 
@@ -38,7 +38,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:44](https://github.com/WEB
 
 > **apple\_pay**: `"apple_pay"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:74](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L74)
+Defined in: [src/types/payments/paymentMethod.type.ts:78](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L78)
 
 Apple Pay — обычно через payment_token
 
@@ -48,7 +48,7 @@ Apple Pay — обычно через payment_token
 
 > **b2b\_sberbank**: `"b2b_sberbank"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:50](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L50)
+Defined in: [src/types/payments/paymentMethod.type.ts:51](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L51)
 
 СберБанк Бизнес Онлайн
 
@@ -58,7 +58,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:50](https://github.com/WEB
 
 > **bank\_card**: `"bank_card"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:26](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L26)
+Defined in: [src/types/payments/paymentMethod.type.ts:27](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L27)
 
 Банковская карта или карта МИР
 
@@ -68,9 +68,19 @@ Defined in: [src/types/payments/paymentMethod.type.ts:26](https://github.com/WEB
 
 > **cash**: `"cash"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:59](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L59)
+Defined in: [src/types/payments/paymentMethod.type.ts:60](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L60)
 
 Наличные
+
+***
+
+### electronic\_certificate
+
+> **electronic\_certificate**: `"electronic_certificate"`
+
+Defined in: [src/types/payments/paymentMethod.type.ts:69](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L69)
+
+Электронный сертификат
 
 ***
 
@@ -78,7 +88,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:59](https://github.com/WEB
 
 > **google\_pay**: `"google_pay"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:77](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L77)
+Defined in: [src/types/payments/paymentMethod.type.ts:81](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L81)
 
 Google Pay — обычно через payment_token
 
@@ -88,7 +98,7 @@ Google Pay — обычно через payment_token
 
 > **installments**: `"installments"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:62](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L62)
+Defined in: [src/types/payments/paymentMethod.type.ts:63](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L63)
 
 Заплатить по частям
 
@@ -98,7 +108,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:62](https://github.com/WEB
 
 > **mobile\_balance**: `"mobile_balance"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:56](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L56)
+Defined in: [src/types/payments/paymentMethod.type.ts:57](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L57)
 
 Баланс телефона
 
@@ -108,7 +118,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:56](https://github.com/WEB
 
 > **qiwi**: `"qiwi"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:35](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L35)
+Defined in: [src/types/payments/paymentMethod.type.ts:36](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L36)
 
 QIWI Кошелек
 
@@ -122,7 +132,7 @@ QIWI Кошелек
 
 > **sber\_bnpl**: `"sber_bnpl"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:68](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L68)
+Defined in: [src/types/payments/paymentMethod.type.ts:72](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L72)
 
 Плати частями (BNPL от СберБанка)
 
@@ -132,7 +142,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:68](https://github.com/WEB
 
 > **sber\_loan**: `"sber_loan"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:65](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L65)
+Defined in: [src/types/payments/paymentMethod.type.ts:66](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L66)
 
 «Покупки в кредит» от Сбербанка
 
@@ -142,7 +152,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:65](https://github.com/WEB
 
 > **sberbank**: `"sberbank"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:38](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L38)
+Defined in: [src/types/payments/paymentMethod.type.ts:39](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L39)
 
 SberPay
 
@@ -152,7 +162,7 @@ SberPay
 
 > **sbp**: `"sbp"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:53](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L53)
+Defined in: [src/types/payments/paymentMethod.type.ts:54](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L54)
 
 СБП (Система быстрых платежей)
 
@@ -162,7 +172,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:53](https://github.com/WEB
 
 > **tinkoff\_bank**: `"tinkoff_bank"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:47](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L47)
+Defined in: [src/types/payments/paymentMethod.type.ts:48](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L48)
 
 Тинькофф (T-Pay)
 
@@ -172,7 +182,7 @@ Defined in: [src/types/payments/paymentMethod.type.ts:47](https://github.com/WEB
 
 > **webmoney**: `"webmoney"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:83](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L83)
+Defined in: [src/types/payments/paymentMethod.type.ts:87](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L87)
 
 WebMoney
 
@@ -186,7 +196,7 @@ WebMoney прекратил работу в РФ в 2022 году.
 
 > **wechat**: `"wechat"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:89](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L89)
+Defined in: [src/types/payments/paymentMethod.type.ts:93](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L93)
 
 WeChat Pay
 
@@ -200,6 +210,6 @@ WeChat Pay
 
 > **yoo\_money**: `"yoo_money"`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:29](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L29)
+Defined in: [src/types/payments/paymentMethod.type.ts:30](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L30)
 
 ЮMoney

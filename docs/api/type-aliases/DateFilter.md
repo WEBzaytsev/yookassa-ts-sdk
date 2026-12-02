@@ -8,7 +8,7 @@
 
 > **DateFilter** = `object`
 
-Defined in: [src/types/api.types.ts:6](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L6)
+Defined in: [src/types/api.types.ts:7](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L7)
 
 Фильтр по времени. Формат ISO 8601. Пример: `created_at.gte=2018-07-18T10:51:18.139Z`
 
@@ -18,7 +18,7 @@ Defined in: [src/types/api.types.ts:6](https://github.com/WEBzaytsev/yookassa-ts
 
 > `optional` **gt?**: `string`
 
-Defined in: [src/types/api.types.ts:10](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L10)
+Defined in: [src/types/api.types.ts:11](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L11)
 
 Позже указанного момента
 
@@ -28,7 +28,7 @@ Defined in: [src/types/api.types.ts:10](https://github.com/WEBzaytsev/yookassa-t
 
 > `optional` **gte?**: `string`
 
-Defined in: [src/types/api.types.ts:8](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L8)
+Defined in: [src/types/api.types.ts:9](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L9)
 
 Не раньше указанного момента (включительно)
 
@@ -38,7 +38,7 @@ Defined in: [src/types/api.types.ts:8](https://github.com/WEBzaytsev/yookassa-ts
 
 > `optional` **lt?**: `string`
 
-Defined in: [src/types/api.types.ts:14](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L14)
+Defined in: [src/types/api.types.ts:15](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L15)
 
 Раньше указанного момента
 
@@ -48,6 +48,6 @@ Defined in: [src/types/api.types.ts:14](https://github.com/WEBzaytsev/yookassa-t
 
 > `optional` **lte?**: `string`
 
-Defined in: [src/types/api.types.ts:12](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/api.types.ts#L12)
+Defined in: [src/types/api.types.ts:13](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/api.types.ts#L13)
 
 Не позже указанного момента (включительно)

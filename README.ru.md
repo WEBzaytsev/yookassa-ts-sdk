@@ -142,6 +142,23 @@ console.log(payment.confirmation.confirmation_url);
 | `sdk.invoices.create(data, idempotenceKey?)` | Создать счёт |
 | `sdk.invoices.load(id)` | Получить счёт по ID |
 
+### Кассовые ссылки
+
+| Метод | Описание |
+| --- | --- |
+| `sdk.posLinks.list(filter?)` | Список кассовых ссылок |
+| `sdk.posLinks.create(data, idempotenceKey?)` | Активировать кассовую ссылку |
+| `sdk.posLinks.load(id)` | Получить кассовую ссылку по ID |
+| `sdk.posLinks.changeRecipient(id, data, key?)` | Изменить привязанную торговую точку |
+| `sdk.posLinks.activate(id)` | Повторно активировать кассовую ссылку |
+| `sdk.posLinks.deactivate(id)` | Деактивировать кассовую ссылку |
+
+### Коды маркировки
+
+| Метод | Описание |
+| --- | --- |
+| `sdk.markCodeVerifications.create(data, idempotenceKey?)` | Проверить коды маркировки в разрешительном режиме |
+
 ### Вебхуки
 
 Управление (`create`, `list`, `delete`) — через OAuth-токен. Методы `verify*` — со стандартным секретным ключом.
@@ -155,11 +172,11 @@ console.log(payment.confirmation.confirmation_url);
 | `sdk.webhooks.verifyPayment(body)` | Разобрать и загрузить уведомление о платеже |
 | `sdk.webhooks.verifyRefund(body)` | Разобрать и загрузить уведомление о возврате |
 
-### Магазин (требуется OAuth)
+### Магазин или шлюз
 
 | Метод | Описание |
 | --- | --- |
-| `sdk.shop.info()` | Получить информацию о магазине |
+| `sdk.shop.info(onBehalfOf?)` | Получить информацию о магазине или шлюзе |
 
 ## Обработка ошибок
 
@@ -181,7 +198,7 @@ try {
 
 - [x] **Выплаты** — создание, загрузка, список, поиск
 - [x] **Сделки, персональные данные, банки СБП, счета, сохранённые способы оплаты** — см. таблицы API выше
-- [ ] **Самозанятые** — отдельные сценарии поверх общих типов выплат
+- [x] **Кассовые ссылки и проверка кодов маркировки** — см. таблицы API выше
 
 ## Мейнтейнер
 

@@ -91,19 +91,37 @@ export namespace Receipts {
              */
             created_at: string
         }
+        /** Часовой пояс места расчёта: смещение от UTC в часах */
+        timezone?: number
+        /** Признак расчёта в интернете (тег 54 ФЗ — 1125) */
+        internet?: boolean
+        /** Параметры управления фискализацией */
+        fiscalization_process_options?: {
+            mark_code_verification_options?: {
+                mode: 'verification_at_fiscalization' | 'preliminary_verification' | 'no_verification'
+            }
+        }
     }
 
-    export type CreateReceiptType = Pick<
-        IReceipt,
-        | 'type'
-        | 'payment_id'
-        | 'refund_id'
-        | 'items'
-        | 'tax_system_code'
-        | 'receipt_industry_details'
-        | 'receipt_operational_details'
-        | 'on_behalf_of'
+    export type CreateReceiptType = Omit<
+        Pick<
+            IReceipt,
+            | 'type'
+            | 'payment_id'
+            | 'refund_id'
+            | 'items'
+            | 'tax_system_code'
+            | 'receipt_industry_details'
+            | 'receipt_operational_details'
+            | 'on_behalf_of'
+            | 'timezone'
+            | 'internet'
+            | 'fiscalization_process_options'
+        >,
+        'items'
     > & {
+        /** Товары в отдельном чеке */
+        items: Items.PostReceiptItem[]
         /** Данные пользователя. Минимум контактов: для Чеков ЮKassa — `customer.email`; иначе — `customer.email` или `customer.phone`. */
         customer: Customer
         /** Регистрация чека в кассе сразу после создания. Передавайте только `true` */
@@ -127,8 +145,16 @@ export namespace Receipts {
     export type ReceiptinPaymentType = Partial<
         Pick<
             CreateReceiptType,
-            'customer' | 'tax_system_code' | 'receipt_industry_details' | 'receipt_operational_details'
+            | 'customer'
+            | 'tax_system_code'
+            | 'receipt_industry_details'
+            | 'receipt_operational_details'
+            | 'timezone'
+            | 'internet'
+            | 'fiscalization_process_options'
         >
-    > &
-        Required<Pick<CreateReceiptType, 'items'>>
+    > & {
+        /** Товары в чеке платежа или возврата */
+        items: Items.Item[]
+    }
 }

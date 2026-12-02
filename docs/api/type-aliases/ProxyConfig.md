@@ -8,6 +8,6 @@
 
 > **ProxyConfig** = `string`
 
-Defined in: [src/client/connector.ts:21](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/client/connector.ts#L21)
+Defined in: [src/client/connector.ts:21](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/connector.ts#L21)
 
 URL прокси-сервера

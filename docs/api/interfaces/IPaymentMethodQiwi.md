@@ -6,7 +6,7 @@
 
 # ~~Interface: IPaymentMethodQiwi~~
 
-Defined in: [src/types/payments/paymentMethod.type.ts:255](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L255)
+Defined in: [src/types/payments/paymentMethod.type.ts:259](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L259)
 
 QIWI Кошелек
 
@@ -20,7 +20,7 @@ QIWI Кошелек
 
 > `optional` **phone?**: `string`
 
-Defined in: [src/types/payments/paymentMethod.type.ts:258](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L258)
+Defined in: [src/types/payments/paymentMethod.type.ts:262](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L262)
 
 Телефон аккаунта QIWI. Формат ITU-T E.164, например 79000000000
 
@@ -30,4 +30,4 @@ Defined in: [src/types/payments/paymentMethod.type.ts:258](https://github.com/WE
 
 > **type**: [`qiwi`](../enumerations/PaymentMethodsEnum.md#qiwi)
 
-Defined in: [src/types/payments/paymentMethod.type.ts:256](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentMethod.type.ts#L256)
+Defined in: [src/types/payments/paymentMethod.type.ts:260](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentMethod.type.ts#L260)

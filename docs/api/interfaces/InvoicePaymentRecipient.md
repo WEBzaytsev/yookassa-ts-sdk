@@ -6,7 +6,7 @@
 
 # Interface: InvoicePaymentRecipient
 
-Defined in: [src/types/invoice.type.ts:17](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/invoice.type.ts#L17)
+Defined in: [src/types/invoice.type.ts:17](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/invoice.type.ts#L17)
 
 Получатель платежа по счёту (только `gateway`)
 
@@ -16,4 +16,4 @@ Defined in: [src/types/invoice.type.ts:17](https://github.com/WEBzaytsev/yookass
 
 > **gateway\_id**: `string`
 
-Defined in: [src/types/invoice.type.ts:18](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/invoice.type.ts#L18)
+Defined in: [src/types/invoice.type.ts:18](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/invoice.type.ts#L18)

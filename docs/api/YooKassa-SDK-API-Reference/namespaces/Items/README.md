@@ -9,7 +9,9 @@
 ## Interfaces
 
 - [Item](interfaces/Item.md)
+- [MarkCodeInfo](interfaces/MarkCodeInfo.md)
 - [PaymentSubjectIndustryDetails](interfaces/PaymentSubjectIndustryDetails.md)
+- [PostReceiptItem](interfaces/PostReceiptItem.md)
 
 ## Type Aliases
 

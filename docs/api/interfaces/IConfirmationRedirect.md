@@ -6,7 +6,7 @@
 
 # Interface: IConfirmationRedirect
 
-Defined in: [src/types/payments/paymentsConfirmation.type.ts:43](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentsConfirmation.type.ts#L43)
+Defined in: [src/types/payments/paymentsConfirmation.type.ts:43](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentsConfirmation.type.ts#L43)
 
 **Сценарий Redirect**
 
@@ -23,7 +23,7 @@ Defined in: [src/types/payments/paymentsConfirmation.type.ts:43](https://github.
 
 > `optional` **confirmation\_url?**: `string`
 
-Defined in: [src/types/payments/paymentsConfirmation.type.ts:47](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentsConfirmation.type.ts#L47)
+Defined in: [src/types/payments/paymentsConfirmation.type.ts:47](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentsConfirmation.type.ts#L47)
 
 URL для подтверждения оплаты
 
@@ -33,7 +33,7 @@ URL для подтверждения оплаты
 
 > `optional` **enforce?**: `boolean`
 
-Defined in: [src/types/payments/paymentsConfirmation.type.ts:49](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentsConfirmation.type.ts#L49)
+Defined in: [src/types/payments/paymentsConfirmation.type.ts:49](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentsConfirmation.type.ts#L49)
 
 Запрос 3-D Secure при приёме карт без подтверждения по умолчанию. Иначе 3-D Secure управляет ЮKassa
 
@@ -43,7 +43,7 @@ Defined in: [src/types/payments/paymentsConfirmation.type.ts:49](https://github.
 
 > `optional` **locale?**: [`LocaleEnum`](../enumerations/LocaleEnum.md)
 
-Defined in: [src/types/payments/paymentsConfirmation.type.ts:23](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentsConfirmation.type.ts#L23)
+Defined in: [src/types/payments/paymentsConfirmation.type.ts:23](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentsConfirmation.type.ts#L23)
 
 Язык интерфейса, писем и SMS (ISO/IEC 15897): `ru_RU`, `en_US`. Регистр важен
 
@@ -57,7 +57,7 @@ Defined in: [src/types/payments/paymentsConfirmation.type.ts:23](https://github.
 
 > `optional` **return\_url?**: `string`
 
-Defined in: [src/types/payments/paymentsConfirmation.type.ts:56](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentsConfirmation.type.ts#L56)
+Defined in: [src/types/payments/paymentsConfirmation.type.ts:56](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentsConfirmation.type.ts#L56)
 
 URL возврата после подтверждения или отмены. До 2048 символов.
 
@@ -73,7 +73,7 @@ https://yookassa.ru/developers/api#create_payment
 
 > **type**: `"redirect"`
 
-Defined in: [src/types/payments/paymentsConfirmation.type.ts:45](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/payments/paymentsConfirmation.type.ts#L45)
+Defined in: [src/types/payments/paymentsConfirmation.type.ts:45](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/payments/paymentsConfirmation.type.ts#L45)
 
 Код сценария подтверждения
 

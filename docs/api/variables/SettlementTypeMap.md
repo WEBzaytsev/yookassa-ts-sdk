@@ -8,7 +8,7 @@
 
 > `const` **SettlementTypeMap**: `object`
 
-Defined in: [src/dictionaries.ts:175](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/dictionaries.ts#L175)
+Defined in: [src/dictionaries.ts:170](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/dictionaries.ts#L170)
 
 Тип расчёта. Передаётся в `settlements.type` при создании чека.
 

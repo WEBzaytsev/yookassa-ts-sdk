@@ -6,7 +6,7 @@
 
 # Interface: CardRequestDataWithCsc
 
-Defined in: [src/types/savedPaymentMethod.type.ts:54](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L54)
+Defined in: [src/types/savedPaymentMethod.type.ts:54](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L54)
 
 Данные карты с CVC для сохранения способа оплаты
 
@@ -16,7 +16,7 @@ Defined in: [src/types/savedPaymentMethod.type.ts:54](https://github.com/WEBzayt
 
 > `optional` **cardholder?**: `string`
 
-Defined in: [src/types/savedPaymentMethod.type.ts:59](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L59)
+Defined in: [src/types/savedPaymentMethod.type.ts:59](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L59)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/types/savedPaymentMethod.type.ts:59](https://github.com/WEBzayt
 
 > **csc**: `string`
 
-Defined in: [src/types/savedPaymentMethod.type.ts:58](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L58)
+Defined in: [src/types/savedPaymentMethod.type.ts:58](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L58)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/types/savedPaymentMethod.type.ts:58](https://github.com/WEBzayt
 
 > **expiry\_month**: `string`
 
-Defined in: [src/types/savedPaymentMethod.type.ts:57](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L57)
+Defined in: [src/types/savedPaymentMethod.type.ts:57](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L57)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/types/savedPaymentMethod.type.ts:57](https://github.com/WEBzayt
 
 > **expiry\_year**: `string`
 
-Defined in: [src/types/savedPaymentMethod.type.ts:56](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L56)
+Defined in: [src/types/savedPaymentMethod.type.ts:56](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L56)
 
 ***
 
@@ -48,4 +48,4 @@ Defined in: [src/types/savedPaymentMethod.type.ts:56](https://github.com/WEBzayt
 
 > **number**: `string`
 
-Defined in: [src/types/savedPaymentMethod.type.ts:55](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L55)
+Defined in: [src/types/savedPaymentMethod.type.ts:55](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L55)

@@ -6,7 +6,7 @@
 
 # Interface: SavePaymentMethodSbpPayerBankDetails
 
-Defined in: [src/types/savedPaymentMethod.type.ts:95](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L95)
+Defined in: [src/types/savedPaymentMethod.type.ts:95](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L95)
 
 Реквизиты счёта СБП при привязке
 
@@ -16,6 +16,6 @@ Defined in: [src/types/savedPaymentMethod.type.ts:95](https://github.com/WEBzayt
 
 > **bank\_id**: `string`
 
-Defined in: [src/types/savedPaymentMethod.type.ts:97](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L97)
+Defined in: [src/types/savedPaymentMethod.type.ts:97](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L97)
 
 ID банка в СБП

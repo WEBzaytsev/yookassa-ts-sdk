@@ -6,7 +6,7 @@
 
 # Interface: IRefund
 
-Defined in: [src/types/refunds/refund.type.ts:47](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/refunds/refund.type.ts#L47)
+Defined in: [src/types/refunds/refund.type.ts:47](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/refunds/refund.type.ts#L47)
 
 **Объект возврата**
 
@@ -20,7 +20,7 @@ Defined in: [src/types/refunds/refund.type.ts:47](https://github.com/WEBzaytsev/
 
 > **amount**: [`IAmount`](../../../../interfaces/IAmount.md)
 
-Defined in: [src/types/refunds/refund.type.ts:78](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/refunds/refund.type.ts#L78)
+Defined in: [src/types/refunds/refund.type.ts:78](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/refunds/refund.type.ts#L78)
 
 Сумма, возвращённая пользователю
 
@@ -30,7 +30,7 @@ Defined in: [src/types/refunds/refund.type.ts:78](https://github.com/WEBzaytsev/
 
 > `readonly` `optional` **cancellation\_details?**: [`IRefundCancellationDetails`](IRefundCancellationDetails.md)
 
-Defined in: [src/types/refunds/refund.type.ts:64](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/refunds/refund.type.ts#L64)
+Defined in: [src/types/refunds/refund.type.ts:64](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/refunds/refund.type.ts#L64)
 
 Комментарий к `canceled`: кто и почему отменил
 
@@ -40,7 +40,7 @@ Defined in: [src/types/refunds/refund.type.ts:64](https://github.com/WEBzaytsev/
 
 > `readonly` **created\_at**: `string`
 
-Defined in: [src/types/refunds/refund.type.ts:76](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/refunds/refund.type.ts#L76)
+Defined in: [src/types/refunds/refund.type.ts:76](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/refunds/refund.type.ts#L76)
 
 Время создания (UTC, ISO 8601). Пример: `2017-11-03T11:52:31.827Z`
 
@@ -50,7 +50,7 @@ Defined in: [src/types/refunds/refund.type.ts:76](https://github.com/WEBzaytsev/
 
 > `optional` **deal?**: `RefundDealType`
 
-Defined in: [src/types/refunds/refund.type.ts:90](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/refunds/refund.type.ts#L90)
+Defined in: [src/types/refunds/refund.type.ts:90](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/refunds/refund.type.ts#L90)
 
 Сделка возврата.
 Есть при [Безопасной сделке](https://yookassa.ru/developers/solutions-for-platforms/safe-deal/basics).
@@ -61,7 +61,7 @@ Defined in: [src/types/refunds/refund.type.ts:90](https://github.com/WEBzaytsev/
 
 > `optional` **description?**: `string`
 
-Defined in: [src/types/refunds/refund.type.ts:80](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/refunds/refund.type.ts#L80)
+Defined in: [src/types/refunds/refund.type.ts:80](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/refunds/refund.type.ts#L80)
 
 Основание возврата
 
@@ -71,7 +71,7 @@ Defined in: [src/types/refunds/refund.type.ts:80](https://github.com/WEBzaytsev/
 
 > `readonly` **id**: `string`
 
-Defined in: [src/types/refunds/refund.type.ts:49](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/refunds/refund.type.ts#L49)
+Defined in: [src/types/refunds/refund.type.ts:49](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/refunds/refund.type.ts#L49)
 
 ID возврата в ЮKassa
 
@@ -81,7 +81,7 @@ ID возврата в ЮKassa
 
 > `optional` **metadata?**: [`Metadata`](../../../../interfaces/Metadata.md)
 
-Defined in: [src/types/refunds/refund.type.ts:102](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/refunds/refund.type.ts#L102)
+Defined in: [src/types/refunds/refund.type.ts:102](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/refunds/refund.type.ts#L102)
 
 Произвольные данные
 
@@ -91,7 +91,7 @@ Defined in: [src/types/refunds/refund.type.ts:102](https://github.com/WEBzaytsev
 
 > **payment\_id**: `string`
 
-Defined in: [src/types/refunds/refund.type.ts:51](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/refunds/refund.type.ts#L51)
+Defined in: [src/types/refunds/refund.type.ts:51](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/refunds/refund.type.ts#L51)
 
 ID платежа в ЮKassa
 
@@ -101,7 +101,7 @@ ID платежа в ЮKassa
 
 > `readonly` `optional` **receipt\_registration?**: [`ReceiptRegistrationStatus`](../../Receipts/type-aliases/ReceiptRegistrationStatus.md)
 
-Defined in: [src/types/refunds/refund.type.ts:72](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/refunds/refund.type.ts#L72)
+Defined in: [src/types/refunds/refund.type.ts:72](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/refunds/refund.type.ts#L72)
 
 Статус регистрации чека:
 - `pending` — в обработке;
@@ -115,7 +115,7 @@ Defined in: [src/types/refunds/refund.type.ts:72](https://github.com/WEBzaytsev/
 
 > `readonly` `optional` **refund\_authorization\_details?**: `object`
 
-Defined in: [src/types/refunds/refund.type.ts:97](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/refunds/refund.type.ts#L97)
+Defined in: [src/types/refunds/refund.type.ts:97](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/refunds/refund.type.ts#L97)
 
 Авторизация возврата по банковской карте.
 Есть для возвратов по карточным платежам.
@@ -132,7 +132,7 @@ RRN — ID транзакции у эмитента
 
 > `readonly` `optional` **refund\_method?**: [`RefundMethod`](../../../../type-aliases/RefundMethod.md)
 
-Defined in: [src/types/refunds/refund.type.ts:92](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/refunds/refund.type.ts#L92)
+Defined in: [src/types/refunds/refund.type.ts:92](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/refunds/refund.type.ts#L92)
 
 Детали возврата — зависят от способа оплаты платежа
 
@@ -142,7 +142,7 @@ Defined in: [src/types/refunds/refund.type.ts:92](https://github.com/WEBzaytsev/
 
 > `optional` **sources?**: [`IRefundSource`](IRefundSource.md)[]
 
-Defined in: [src/types/refunds/refund.type.ts:85](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/refunds/refund.type.ts#L85)
+Defined in: [src/types/refunds/refund.type.ts:85](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/refunds/refund.type.ts#L85)
 
 Магазин и сумма удержания для возврата.
 Есть при [Сплитовании платежей](https://yookassa.ru/developers/solutions-for-platforms/split-payments/basics).
@@ -153,7 +153,7 @@ Defined in: [src/types/refunds/refund.type.ts:85](https://github.com/WEBzaytsev/
 
 > `readonly` **status**: [`RefundStatus`](../type-aliases/RefundStatus.md)
 
-Defined in: [src/types/refunds/refund.type.ts:62](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/refunds/refund.type.ts#L62)
+Defined in: [src/types/refunds/refund.type.ts:62](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/refunds/refund.type.ts#L62)
 
 Статус возврата:
 - `pending` — создан, обрабатывается;

@@ -6,9 +6,13 @@
 
 # Interface: Item
 
-Defined in: [src/types/receipt/item.type.ts:138](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L138)
+Defined in: [src/types/receipt/item.type.ts:138](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L138)
 
 Товары в заказе. До 100 позиций для чеков по 54-ФЗ, до 6 — для самозанятых.
+
+## Extended by
+
+- [`PostReceiptItem`](PostReceiptItem.md)
 
 ## Properties
 
@@ -16,7 +20,7 @@ Defined in: [src/types/receipt/item.type.ts:138](https://github.com/WEBzaytsev/y
 
 > `optional` **agent\_type?**: `"banking_payment_agent"` \| `"banking_payment_subagent"` \| `"payment_agent"` \| `"payment_subagent"` \| `"attorney"` \| `"commissioner"` \| `"agent"`
 
-Defined in: [src/types/receipt/item.type.ts:223](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L223)
+Defined in: [src/types/receipt/item.type.ts:223](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L223)
 
 Тип посредника, реализующего товар или услугу. Обязателен с ФФД 1.1.
 [Перечень значений](https://yookassa.ru/developers/payment-acceptance/receipts/54fz/other-services/parameters-values#agent-type).
@@ -28,7 +32,7 @@ Defined in: [src/types/receipt/item.type.ts:223](https://github.com/WEBzaytsev/y
 
 > **amount**: [`IAmount`](../../../../interfaces/IAmount.md)
 
-Defined in: [src/types/receipt/item.type.ts:142](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L142)
+Defined in: [src/types/receipt/item.type.ts:142](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L142)
 
 Цена товара (тег 54 ФЗ — 1079)
 
@@ -38,7 +42,7 @@ Defined in: [src/types/receipt/item.type.ts:142](https://github.com/WEBzaytsev/y
 
 > `optional` **country\_of\_origin\_code?**: `string`
 
-Defined in: [src/types/receipt/item.type.ts:203](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L203)
+Defined in: [src/types/receipt/item.type.ts:203](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L203)
 
 Код страны происхождения по [ОК (МК (ИСО 3166) 004-97) 025-2001](http://docs.cntd.ru/document/842501280).
 
@@ -54,7 +58,7 @@ Defined in: [src/types/receipt/item.type.ts:203](https://github.com/WEBzaytsev/y
 
 > `optional` **customs\_declaration\_number?**: `string`
 
-Defined in: [src/types/receipt/item.type.ts:210](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L210)
+Defined in: [src/types/receipt/item.type.ts:210](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L210)
 
 Номер таможенной декларации (1–32 символа).
 
@@ -68,7 +72,7 @@ Defined in: [src/types/receipt/item.type.ts:210](https://github.com/WEBzaytsev/y
 
 > **description**: `string`
 
-Defined in: [src/types/receipt/item.type.ts:140](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L140)
+Defined in: [src/types/receipt/item.type.ts:140](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L140)
 
 Название товара (1–128 символов). Тег 54 ФЗ — 1030
 
@@ -78,7 +82,7 @@ Defined in: [src/types/receipt/item.type.ts:140](https://github.com/WEBzaytsev/y
 
 > `optional` **excise?**: `string`
 
-Defined in: [src/types/receipt/item.type.ts:215](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L215)
+Defined in: [src/types/receipt/item.type.ts:215](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L215)
 
 Сумма акциза с копейками (тег 54 ФЗ — 1229). До 2 знаков после точки.
 
@@ -88,9 +92,9 @@ Defined in: [src/types/receipt/item.type.ts:215](https://github.com/WEBzaytsev/y
 
 ### mark\_code\_info?
 
-> `optional` **mark\_code\_info?**: `MarkCodeInfo`
+> `optional` **mark\_code\_info?**: [`MarkCodeInfo`](MarkCodeInfo.md)
 
-Defined in: [src/types/receipt/item.type.ts:243](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L243)
+Defined in: [src/types/receipt/item.type.ts:245](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L245)
 
 Код товара (тег 54 ФЗ — 1163).
 
@@ -106,7 +110,7 @@ Defined in: [src/types/receipt/item.type.ts:243](https://github.com/WEBzaytsev/y
 
 > `optional` **mark\_mode?**: `"0"`
 
-Defined in: [src/types/receipt/item.type.ts:252](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L252)
+Defined in: [src/types/receipt/item.type.ts:254](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L254)
 
 Режим обработки кода маркировки (тег 54 ФЗ — 2102).
 
@@ -122,7 +126,7 @@ Defined in: [src/types/receipt/item.type.ts:252](https://github.com/WEBzaytsev/y
 
 > `optional` **mark\_quantity?**: `MarkQuantity`
 
-Defined in: [src/types/receipt/item.type.ts:178](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L178)
+Defined in: [src/types/receipt/item.type.ts:178](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L178)
 
 Дробное количество маркированного товара (тег 54 ФЗ — 1291).
 
@@ -139,7 +143,7 @@ Defined in: [src/types/receipt/item.type.ts:178](https://github.com/WEBzaytsev/y
 
 > `optional` **measure?**: `"piece"` \| `"gram"` \| `"kilogram"` \| `"ton"` \| `"centimeter"` \| `"decimeter"` \| `"meter"` \| `"square_centimeter"` \| `"square_decimeter"` \| `"square_meter"` \| `"milliliter"` \| `"liter"` \| `"cubic_meter"` \| `"kilowatt_hour"` \| `"gigacalorie"` \| `"day"` \| `"hour"` \| `"minute"` \| `"second"` \| `"kilobyte"` \| `"megabyte"` \| `"gigabyte"` \| `"terabyte"` \| `"another"`
 
-Defined in: [src/types/receipt/item.type.ts:167](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L167)
+Defined in: [src/types/receipt/item.type.ts:167](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L167)
 
 Мера количества (тег 54 ФЗ — 2108) — единица измерения: штуки, граммы и т. д.
 
@@ -155,7 +159,7 @@ Defined in: [src/types/receipt/item.type.ts:167](https://github.com/WEBzaytsev/y
 
 > `optional` **payment\_mode?**: [`PaymentMode`](../type-aliases/PaymentMode.md)
 
-Defined in: [src/types/receipt/item.type.ts:194](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L194)
+Defined in: [src/types/receipt/item.type.ts:194](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L194)
 
 Признак способа расчёта (тег 54 ФЗ — 1214) — тип оплаты и факт передачи товара.
 
@@ -171,7 +175,7 @@ Defined in: [src/types/receipt/item.type.ts:194](https://github.com/WEBzaytsev/y
 
 > `optional` **payment\_subject?**: `"another"` \| `"commodity"` \| `"excise"` \| `"job"` \| `"service"` \| `"gambling_bet"` \| `"gambling_prize"` \| `"lottery"` \| `"lottery_prize"` \| `"intellectual_activity"` \| `"payment"` \| `"agent_commission"` \| `"composite"` \| `"property_right"` \| `"non_operating_gain"` \| `"insurance_premium"` \| `"sales_tax"` \| `"resort_fee"` \| `"marked"` \| `"non_marked"` \| `"marked_excise"` \| `"non_marked_excise"` \| `"fine"` \| `"tax"` \| `"lien"` \| `"cost"` \| `"casino"` \| `"agent_withdrawals"` \| `"pension_insurance_without_payouts"` \| `"pension_insurance_with_payouts"` \| `"health_insurance_without_payouts"` \| `"health_insurance_with_payouts"` \| `"health_insurance"`
 
-Defined in: [src/types/receipt/item.type.ts:185](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L185)
+Defined in: [src/types/receipt/item.type.ts:185](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L185)
 
 Признак предмета расчёта (тег 54 ФЗ — 1212) — за что принимаете оплату: товар, услуга и т. д.
 
@@ -185,9 +189,19 @@ Defined in: [src/types/receipt/item.type.ts:185](https://github.com/WEBzaytsev/y
 
 > `optional` **payment\_subject\_industry\_details?**: [`PaymentSubjectIndustryDetails`](PaymentSubjectIndustryDetails.md)[]
 
-Defined in: [src/types/receipt/item.type.ts:256](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L256)
+Defined in: [src/types/receipt/item.type.ts:258](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L258)
 
 Отраслевой реквизит предмета расчёта (тег 54 ФЗ — 1260). Для Чеков ЮKassa или касс на ФФД 1.2
+
+***
+
+### planned\_status?
+
+> `optional` **planned\_status?**: `number`
+
+Defined in: [src/types/receipt/item.type.ts:236](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L236)
+
+Планируемый статус товара (тег 54 ФЗ — 2003)
 
 ***
 
@@ -195,7 +209,7 @@ Defined in: [src/types/receipt/item.type.ts:256](https://github.com/WEBzaytsev/y
 
 > `optional` **product\_code?**: `string`
 
-Defined in: [src/types/receipt/item.type.ts:234](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L234)
+Defined in: [src/types/receipt/item.type.ts:234](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L234)
 
 Код товара (тег 54 ФЗ — 1162) — уникальный номер экземпляра при маркировке.
 
@@ -213,7 +227,7 @@ Defined in: [src/types/receipt/item.type.ts:234](https://github.com/WEBzaytsev/y
 
 > **quantity**: `number`
 
-Defined in: [src/types/receipt/item.type.ts:158](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L158)
+Defined in: [src/types/receipt/item.type.ts:158](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L158)
 
 Количество товара (тег 54 ФЗ — 1023).
 
@@ -229,7 +243,7 @@ Defined in: [src/types/receipt/item.type.ts:158](https://github.com/WEBzaytsev/y
 
 > `optional` **supplier?**: [`Supplier`](../type-aliases/Supplier.md)
 
-Defined in: [src/types/receipt/item.type.ts:217](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L217)
+Defined in: [src/types/receipt/item.type.ts:217](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L217)
 
 Поставщик товара или услуги (тег 54 ФЗ — 1224). Для сценария «Сначала платёж, потом чек»
 
@@ -239,7 +253,7 @@ Defined in: [src/types/receipt/item.type.ts:217](https://github.com/WEBzaytsev/y
 
 > **vat\_code**: `number`
 
-Defined in: [src/types/receipt/item.type.ts:150](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/receipt/item.type.ts#L150)
+Defined in: [src/types/receipt/item.type.ts:150](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/receipt/item.type.ts#L150)
 
 Ставка НДС (тег 54 ФЗ — 1199).
 

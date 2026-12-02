@@ -8,11 +8,18 @@ import type {
 } from '../types/api.types'
 import type { GetDealListFilter, SafeDeal, SafeDealRequest } from '../types/deal.type'
 import type { CreateInvoiceRequest, Invoice } from '../types/invoice.type'
+import type { MarkCodeVerification, MarkCodeVerificationRequest } from '../types/markCodeVerification.type'
 import type { Payments } from '../types/payments'
 import type { Payouts } from '../types/payouts/payout.type'
 import type { GetPayoutListFilter } from '../types/payouts/payoutListFilter.type'
 import type { GetPayoutSearchFilter } from '../types/payouts/payoutSearchFilter.type'
 import type { CreatePersonalDataRequest, PersonalData } from '../types/personalData.type'
+import type {
+    ChangePosLinkRecipientRequest,
+    CreatePosLinkRequest,
+    GetPosLinkListFilter,
+    PosLinkInfo,
+} from '../types/posLink.type'
 import type { Receipts } from '../types/receipt'
 import type { Refunds } from '../types/refunds'
 import type { SavePaymentMethod, SavePaymentMethodData } from '../types/savedPaymentMethod.type'
@@ -419,13 +426,71 @@ export class YooKassaSdk extends Connector {
     }
     // ========== Invoices end ========== //
 
+    // ========== POS links ========== //
+    protected getPosLinkList = async (filter?: Omit<GetPosLinkListFilter, 'cursor'>): Promise<PosLinkInfo[]> => {
+        return this.fetchList<PosLinkInfo, GetPosLinkListFilter>('/pos_links', filter)
+    }
+
+    protected createPosLink = async (data: CreatePosLinkRequest, idempotenceKey?: string): Promise<PosLinkInfo> => {
+        return this.request<PosLinkInfo>({
+            method: 'POST',
+            endpoint: '/pos_links',
+            data,
+            requestId: idempotenceKey,
+        })
+    }
+
+    protected getPosLinkById = async (posLinkId: string): Promise<PosLinkInfo> => {
+        return this.request<PosLinkInfo>({
+            method: 'GET',
+            endpoint: `/pos_links/${posLinkId}`,
+        })
+    }
+
+    protected changePosLinkRecipient = async (
+        posLinkId: string,
+        data: ChangePosLinkRecipientRequest,
+        idempotenceKey?: string,
+    ): Promise<PosLinkInfo> => {
+        return this.request<PosLinkInfo>({
+            method: 'POST',
+            endpoint: `/pos_links/${posLinkId}/recipient`,
+            data,
+            requestId: idempotenceKey,
+        })
+    }
+
+    protected activatePosLink = async (posLinkId: string): Promise<PosLinkInfo> => {
+        return this.request<PosLinkInfo>({ method: 'POST', endpoint: `/pos_links/${posLinkId}/activate` })
+    }
+
+    protected deactivatePosLink = async (posLinkId: string): Promise<PosLinkInfo> => {
+        return this.request<PosLinkInfo>({ method: 'POST', endpoint: `/pos_links/${posLinkId}/deactivate` })
+    }
+    // ========== POS links end ========== //
+
+    // ========== Marking codes ========== //
+    protected createMarkCodeVerification = async (
+        data: MarkCodeVerificationRequest,
+        idempotenceKey?: string,
+    ): Promise<MarkCodeVerification> => {
+        return this.request<MarkCodeVerification>({
+            method: 'POST',
+            endpoint: '/mark_code_verifications',
+            data,
+            requestId: idempotenceKey,
+        })
+    }
+    // ========== Marking codes end ========== //
+
     // ========== Shop ========== //
-    /** Возвращает данные магазина (нужен OAuth-токен) */
-    protected getShopInfo = async (): Promise<IShopInfo> => {
+    /** Возвращает данные магазина или шлюза */
+    protected getShopInfo = async (onBehalfOf?: string): Promise<IShopInfo> => {
         return this.request<IShopInfo>({
             method: 'GET',
             endpoint: '/me',
-            useOAuth: true,
+            params: onBehalfOf ? { on_behalf_of: onBehalfOf } : undefined,
+            useOAuth: Boolean(this.token),
         })
     }
     // ========== Shop end ========== //
@@ -709,6 +774,28 @@ export class YooKassaSdk extends Connector {
         load: this.getInvoiceById as (invoiceId: string) => Promise<Invoice>,
     }
 
+    /** Кассовые ссылки для офлайн-платежей. */
+    public readonly posLinks = {
+        list: this.getPosLinkList as (filter?: Omit<GetPosLinkListFilter, 'cursor'>) => Promise<PosLinkInfo[]>,
+        create: this.createPosLink as (data: CreatePosLinkRequest, idempotenceKey?: string) => Promise<PosLinkInfo>,
+        load: this.getPosLinkById as (posLinkId: string) => Promise<PosLinkInfo>,
+        changeRecipient: this.changePosLinkRecipient as (
+            posLinkId: string,
+            data: ChangePosLinkRecipientRequest,
+            idempotenceKey?: string,
+        ) => Promise<PosLinkInfo>,
+        activate: this.activatePosLink as (posLinkId: string) => Promise<PosLinkInfo>,
+        deactivate: this.deactivatePosLink as (posLinkId: string) => Promise<PosLinkInfo>,
+    }
+
+    /** Проверка кодов маркировки в разрешительном режиме. */
+    public readonly markCodeVerifications = {
+        create: this.createMarkCodeVerification as (
+            data: MarkCodeVerificationRequest,
+            idempotenceKey?: string,
+        ) => Promise<MarkCodeVerification>,
+    }
+
     /**
      * **Методы работы с вебхуками**
      *
@@ -783,10 +870,10 @@ export class YooKassaSdk extends Connector {
     }
 
     /**
-     * **Магазин**
+     * **Магазин или шлюз**
      *
-     * Данные подключённого магазина.
-     * **Нужен OAuth-токен** — только в партнёрской программе.
+     * Данные подключённого магазина или шлюза. Для партнёров используется OAuth-токен,
+     * для магазина или шлюза — стандартные credentials.
      *
      * @see https://yookassa.ru/developers/api#get_me
      */
@@ -797,7 +884,7 @@ export class YooKassaSdk extends Connector {
          * Возвращает аккаунт: ID, статус, способы оплаты и т. д.
          * @see https://yookassa.ru/developers/api#get_me
          */
-        info: this.getShopInfo as () => Promise<IShopInfo>,
+        info: this.getShopInfo as (onBehalfOf?: string) => Promise<IShopInfo>,
     }
 }
 

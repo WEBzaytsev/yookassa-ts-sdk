@@ -6,7 +6,7 @@
 
 # Class: YooKassaSdk
 
-Defined in: [src/client/sdk.ts:64](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/client/sdk.ts#L64)
+Defined in: [src/client/sdk.ts:71](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/sdk.ts#L71)
 
 YooKassa SDK client for payment processing.
 
@@ -51,7 +51,7 @@ https://yookassa.ru/developers/api
 
 > **new YooKassaSdk**(`init`): `YooKassaSdk`
 
-Defined in: [src/client/connector.ts:252](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/client/connector.ts#L252)
+Defined in: [src/client/connector.ts:257](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/connector.ts#L257)
 
 #### Parameters
 
@@ -73,7 +73,7 @@ Defined in: [src/client/connector.ts:252](https://github.com/WEBzaytsev/yookassa
 
 > `readonly` **deals**: `object`
 
-Defined in: [src/client/sdk.ts:685](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/client/sdk.ts#L685)
+Defined in: [src/client/sdk.ts:750](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/sdk.ts#L750)
 
 Безопасная сделка.
 
@@ -141,7 +141,7 @@ https://yookassa.ru/developers/api#get_deal
 
 > `readonly` **invoices**: `object`
 
-Defined in: [src/client/sdk.ts:701](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/client/sdk.ts#L701)
+Defined in: [src/client/sdk.ts:766](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/sdk.ts#L766)
 
 Выставленные счета (инвойсы).
 
@@ -187,11 +187,39 @@ https://yookassa.ru/developers/api#get_invoice
 
 ***
 
+### markCodeVerifications
+
+> `readonly` **markCodeVerifications**: `object`
+
+Defined in: [src/client/sdk.ts:792](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/sdk.ts#L792)
+
+Проверка кодов маркировки в разрешительном режиме.
+
+#### create
+
+> **create**: (`data`, `idempotenceKey?`) => `Promise`\<[`MarkCodeVerification`](../interfaces/MarkCodeVerification.md)\>
+
+##### Parameters
+
+###### data
+
+[`MarkCodeVerificationRequest`](../interfaces/MarkCodeVerificationRequest.md)
+
+###### idempotenceKey?
+
+`string`
+
+##### Returns
+
+`Promise`\<[`MarkCodeVerification`](../interfaces/MarkCodeVerification.md)\>
+
+***
+
 ### paymentMethods
 
 > `readonly` **paymentMethods**: `object`
 
-Defined in: [src/client/sdk.ts:655](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/client/sdk.ts#L655)
+Defined in: [src/client/sdk.ts:720](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/sdk.ts#L720)
 
 Создание и получение сохранённых способов оплаты (привязка карты и т. п.)
 
@@ -241,7 +269,7 @@ https://yookassa.ru/developers/api#get_payment_method
 
 > `readonly` **payments**: `object`
 
-Defined in: [src/client/sdk.ts:434](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/client/sdk.ts#L434)
+Defined in: [src/client/sdk.ts:499](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/sdk.ts#L499)
 
 Методы работы с платежами
 
@@ -429,7 +457,7 @@ https://yookassa.ru/developers/api#get_payment
 
 > `readonly` **payouts**: `object`
 
-Defined in: [src/client/sdk.ts:608](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/client/sdk.ts#L608)
+Defined in: [src/client/sdk.ts:673](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/sdk.ts#L673)
 
 **Методы работы с выплатами**
 
@@ -542,7 +570,7 @@ https://yookassa.ru/developers/payouts/overview
 
 > `readonly` **personalData**: `object`
 
-Defined in: [src/client/sdk.ts:670](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/client/sdk.ts#L670)
+Defined in: [src/client/sdk.ts:735](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/sdk.ts#L735)
 
 Персональные данные получателя (выплаты с проверкой, выписки)
 
@@ -588,11 +616,117 @@ https://yookassa.ru/developers/api#get_personal_data
 
 ***
 
+### posLinks
+
+> `readonly` **posLinks**: `object`
+
+Defined in: [src/client/sdk.ts:778](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/sdk.ts#L778)
+
+Кассовые ссылки для офлайн-платежей.
+
+#### activate
+
+> **activate**: (`posLinkId`) => `Promise`\<[`PosLinkInfo`](../interfaces/PosLinkInfo.md)\>
+
+##### Parameters
+
+###### posLinkId
+
+`string`
+
+##### Returns
+
+`Promise`\<[`PosLinkInfo`](../interfaces/PosLinkInfo.md)\>
+
+#### changeRecipient
+
+> **changeRecipient**: (`posLinkId`, `data`, `idempotenceKey?`) => `Promise`\<[`PosLinkInfo`](../interfaces/PosLinkInfo.md)\>
+
+##### Parameters
+
+###### posLinkId
+
+`string`
+
+###### data
+
+[`ChangePosLinkRecipientRequest`](../interfaces/ChangePosLinkRecipientRequest.md)
+
+###### idempotenceKey?
+
+`string`
+
+##### Returns
+
+`Promise`\<[`PosLinkInfo`](../interfaces/PosLinkInfo.md)\>
+
+#### create
+
+> **create**: (`data`, `idempotenceKey?`) => `Promise`\<[`PosLinkInfo`](../interfaces/PosLinkInfo.md)\>
+
+##### Parameters
+
+###### data
+
+[`CreatePosLinkRequest`](../interfaces/CreatePosLinkRequest.md)
+
+###### idempotenceKey?
+
+`string`
+
+##### Returns
+
+`Promise`\<[`PosLinkInfo`](../interfaces/PosLinkInfo.md)\>
+
+#### deactivate
+
+> **deactivate**: (`posLinkId`) => `Promise`\<[`PosLinkInfo`](../interfaces/PosLinkInfo.md)\>
+
+##### Parameters
+
+###### posLinkId
+
+`string`
+
+##### Returns
+
+`Promise`\<[`PosLinkInfo`](../interfaces/PosLinkInfo.md)\>
+
+#### list
+
+> **list**: (`filter?`) => `Promise`\<[`PosLinkInfo`](../interfaces/PosLinkInfo.md)[]\>
+
+##### Parameters
+
+###### filter?
+
+`Omit`\<[`GetPosLinkListFilter`](../interfaces/GetPosLinkListFilter.md), `"cursor"`\>
+
+##### Returns
+
+`Promise`\<[`PosLinkInfo`](../interfaces/PosLinkInfo.md)[]\>
+
+#### load
+
+> **load**: (`posLinkId`) => `Promise`\<[`PosLinkInfo`](../interfaces/PosLinkInfo.md)\>
+
+##### Parameters
+
+###### posLinkId
+
+`string`
+
+##### Returns
+
+`Promise`\<[`PosLinkInfo`](../interfaces/PosLinkInfo.md)\>
+
+***
+
 ### receipts
 
 > `readonly` **receipts**: `object`
 
-Defined in: [src/client/sdk.ts:567](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/client/sdk.ts#L567)
+Defined in: [src/client/sdk.ts:632](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/sdk.ts#L632)
 
 **Методы работы с чеками**
 
@@ -681,7 +815,7 @@ https://yookassa.ru/developers/api#receipt
 
 > `readonly` **refunds**: `object`
 
-Defined in: [src/client/sdk.ts:529](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/client/sdk.ts#L529)
+Defined in: [src/client/sdk.ts:594](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/sdk.ts#L594)
 
 Методы работы с возвратами
 
@@ -767,7 +901,7 @@ https://yookassa.ru/developers/api#get_refund
 
 > `readonly` **sbpBanks**: `object`
 
-Defined in: [src/client/sdk.ts:649](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/client/sdk.ts#L649)
+Defined in: [src/client/sdk.ts:714](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/sdk.ts#L714)
 
 Участники СБП — справочник для выплат через СБП
 
@@ -789,20 +923,26 @@ https://yookassa.ru/developers/api#get_sbp_banks
 
 > `readonly` **shop**: `object`
 
-Defined in: [src/client/sdk.ts:793](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/client/sdk.ts#L793)
+Defined in: [src/client/sdk.ts:880](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/sdk.ts#L880)
 
-**Магазин**
+**Магазин или шлюз**
 
-Данные подключённого магазина.
-**Нужен OAuth-токен** — только в партнёрской программе.
+Данные подключённого магазина или шлюза. Для партнёров используется OAuth-токен,
+для магазина или шлюза — стандартные credentials.
 
 #### info
 
-> **info**: () => `Promise`\<[`IShopInfo`](../interfaces/IShopInfo.md)\>
+> **info**: (`onBehalfOf?`) => `Promise`\<[`IShopInfo`](../interfaces/IShopInfo.md)\>
 
 **Данные магазина**
 
 Возвращает аккаунт: ID, статус, способы оплаты и т. д.
+
+##### Parameters
+
+###### onBehalfOf?
+
+`string`
 
 ##### Returns
 
@@ -822,7 +962,7 @@ https://yookassa.ru/developers/api#get_me
 
 > `readonly` **webhooks**: `object`
 
-Defined in: [src/client/sdk.ts:720](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/client/sdk.ts#L720)
+Defined in: [src/client/sdk.ts:807](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/client/sdk.ts#L807)
 
 **Методы работы с вебхуками**
 

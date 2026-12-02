@@ -6,7 +6,7 @@
 
 # Interface: PaymentMethodsConfirmationDataRedirect
 
-Defined in: [src/types/savedPaymentMethod.type.ts:13](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L13)
+Defined in: [src/types/savedPaymentMethod.type.ts:13](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L13)
 
 Подтверждение привязки через редирект (запрос)
 
@@ -16,7 +16,7 @@ Defined in: [src/types/savedPaymentMethod.type.ts:13](https://github.com/WEBzayt
 
 > `optional` **enforce?**: `boolean`
 
-Defined in: [src/types/savedPaymentMethod.type.ts:16](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L16)
+Defined in: [src/types/savedPaymentMethod.type.ts:16](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L16)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [src/types/savedPaymentMethod.type.ts:16](https://github.com/WEBzayt
 
 > `optional` **locale?**: [`ru_RU`](../enumerations/LocaleEnum.md#ru_ru) \| [`en_US`](../enumerations/LocaleEnum.md#en_us)
 
-Defined in: [src/types/savedPaymentMethod.type.ts:17](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L17)
+Defined in: [src/types/savedPaymentMethod.type.ts:17](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L17)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [src/types/savedPaymentMethod.type.ts:17](https://github.com/WEBzayt
 
 > **return\_url**: `string`
 
-Defined in: [src/types/savedPaymentMethod.type.ts:15](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L15)
+Defined in: [src/types/savedPaymentMethod.type.ts:15](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L15)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [src/types/savedPaymentMethod.type.ts:15](https://github.com/WEBzayt
 
 > **type**: `"redirect"`
 
-Defined in: [src/types/savedPaymentMethod.type.ts:14](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a54dd4a4021888ce493b2f0fc27787905ddee7f3/src/types/savedPaymentMethod.type.ts#L14)
+Defined in: [src/types/savedPaymentMethod.type.ts:14](https://github.com/WEBzaytsev/yookassa-ts-sdk/blob/a1fda65bea45526ae71ff5fdf72f9aea54e0da46/src/types/savedPaymentMethod.type.ts#L14)
