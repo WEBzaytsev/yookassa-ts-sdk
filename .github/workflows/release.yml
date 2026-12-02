@@ -77,8 +77,9 @@ jobs:
       - name: Bump version
         id: version
         run: |
-          NEW_VERSION=$(pnpm version ${{ inputs.version }} -m "chore(release): v%s")
-          echo "new_version=${NEW_VERSION}" >> $GITHUB_OUTPUT
+          pnpm version ${{ inputs.version }} -m "chore(release): v%s"
+          NEW_VERSION="v$(node -p 'require("./package.json").version')"
+          echo "new_version=${NEW_VERSION}" >> "$GITHUB_OUTPUT"
 
       - name: Generate changelog
         id: changelog
