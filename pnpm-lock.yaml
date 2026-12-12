@@ -231,13 +231,13 @@ importers:
     devDependencies:
       typedoc:
         specifier: 0.28.20
-        version: 0.28.20(patch_hash=e6776c6394987e4fd429455a0663b4fceedb51a55e3ce04974a51b76a799c3a1)(typescript@6.0.3)
+        version: 0.28.20(patch_hash=e6776c6394987e4fd429455a0663b4fceedb51a55e3ce04974a51b76a799c3a1)(typescript@7.0.2)
       typedoc-plugin-markdown:
         specifier: 4.14.1
-        version: 4.14.1(typedoc@0.28.20(patch_hash=e6776c6394987e4fd429455a0663b4fceedb51a55e3ce04974a51b76a799c3a1)(typescript@6.0.3))
+        version: 4.14.1(typedoc@0.28.20(patch_hash=e6776c6394987e4fd429455a0663b4fceedb51a55e3ce04974a51b76a799c3a1)(typescript@7.0.2))
       typescript:
-        specifier: 6.0.3
-        version: 6.0.3
+        specifier: 7.0.2
+        version: 7.0.2
 
 packages:
 
@@ -2495,17 +2495,17 @@ snapshots:
       - tsx
       - yaml
 
-  typedoc-plugin-markdown@4.14.1(typedoc@0.28.20(patch_hash=e6776c6394987e4fd429455a0663b4fceedb51a55e3ce04974a51b76a799c3a1)(typescript@6.0.3)):
+  typedoc-plugin-markdown@4.14.1(typedoc@0.28.20(patch_hash=e6776c6394987e4fd429455a0663b4fceedb51a55e3ce04974a51b76a799c3a1)(typescript@7.0.2)):
     dependencies:
-      typedoc: 0.28.20(patch_hash=e6776c6394987e4fd429455a0663b4fceedb51a55e3ce04974a51b76a799c3a1)(typescript@6.0.3)
+      typedoc: 0.28.20(patch_hash=e6776c6394987e4fd429455a0663b4fceedb51a55e3ce04974a51b76a799c3a1)(typescript@7.0.2)
 
-  typedoc@0.28.20(patch_hash=e6776c6394987e4fd429455a0663b4fceedb51a55e3ce04974a51b76a799c3a1)(typescript@6.0.3):
+  typedoc@0.28.20(patch_hash=e6776c6394987e4fd429455a0663b4fceedb51a55e3ce04974a51b76a799c3a1)(typescript@7.0.2):
     dependencies:
       '@gerrit0/mini-shiki': 3.23.0
       lunr: 2.3.9
       markdown-it: 14.3.3
       minimatch: 11.0.10
-      typescript: 6.0.3
+      typescript: 7.0.2
       yaml: 2.9.1
 
   typescript@6.0.3: {}
