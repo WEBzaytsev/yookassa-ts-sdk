@@ -37,5 +37,4 @@ export interface PayoutStatementRecipientPersonalDataRequest {
 }
 
 export type CreatePersonalDataRequest =
-    | SbpPayoutRecipientPersonalDataRequest
-    | PayoutStatementRecipientPersonalDataRequest
+    SbpPayoutRecipientPersonalDataRequest | PayoutStatementRecipientPersonalDataRequest

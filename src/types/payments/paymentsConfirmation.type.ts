@@ -1,11 +1,7 @@
 import type { LocaleEnum } from '../general.types'
 
 export type IConfirmation =
-    | IConfirmationRedirect
-    | IConfirmationEmbedded
-    | IConfirmationQR
-    | IConfirmationExternal
-    | IConfirmationMobileApp
+    IConfirmationRedirect | IConfirmationEmbedded | IConfirmationQR | IConfirmationExternal | IConfirmationMobileApp
 
 export enum ConfirmationTypesEnum {
     embedded = 'embedded',

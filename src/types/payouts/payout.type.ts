@@ -78,9 +78,7 @@ export namespace Payouts {
 
     /** Данные назначения выплаты (запрос создания) */
     export type PayoutDestinationData =
-        | PayoutToYooMoneyDestinationData
-        | PayoutToBankCardDestinationData
-        | PayoutToSbpDestinationData
+        PayoutToYooMoneyDestinationData | PayoutToBankCardDestinationData | PayoutToSbpDestinationData
 
     // ========== Cancellation ========== //
 

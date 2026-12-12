@@ -14,7 +14,17 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - axios@1.22.0
   - globster@1.0.0
-  - knip@6.50.0
+  - '@biomejs/biome@2.6.11'
+  - '@biomejs/cli-android-arm64@2.6.11'
+  - '@biomejs/cli-android-x64@2.6.11'
+  - '@biomejs/cli-darwin-arm64@2.6.11'
+  - '@biomejs/cli-darwin-x64@2.6.11'
+  - '@biomejs/cli-linux-arm64-musl@2.6.11'
+  - '@biomejs/cli-linux-arm64@2.6.11'
+  - '@biomejs/cli-linux-x64-musl@2.6.11'
+  - '@biomejs/cli-linux-x64@2.6.11'
+  - '@biomejs/cli-win32-arm64@2.6.11'
+  - '@biomejs/cli-win32-x64@2.6.11'
 
 patchedDependencies:
   tsup@9.0.0: patches/tsup@9.0.0.patch

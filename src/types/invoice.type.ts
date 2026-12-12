@@ -59,11 +59,7 @@ export interface CreateInvoiceRequest {
 export type InvoiceCancellationParty = 'yoo_money' | 'merchant'
 
 export type InvoiceCancellationReason =
-    | 'invoice_canceled'
-    | 'invoice_expired'
-    | 'general_decline'
-    | 'payment_canceled'
-    | 'payment_expired_on_capture'
+    'invoice_canceled' | 'invoice_expired' | 'general_decline' | 'payment_canceled' | 'payment_expired_on_capture'
 
 export interface InvoiceCancellationDetails {
     party: InvoiceCancellationParty
